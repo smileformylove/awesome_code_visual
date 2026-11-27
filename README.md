@@ -182,6 +182,10 @@ These tools turn source code, dependency data or a system description into navig
 - **[CodeBoarding](https://github.com/brianluby/codeboarding)** **OSS** — Generates navigable architecture diagrams and component documentation from a codebase.
 - **[arch-viewer](https://github.com/axumquant/arch-viewer)** **OSS** — Repository architecture viewer for inspecting relationships between modules and services.
 - **[CodeAtlas](https://github.com/Time-Open-Source-Foundation/CodeAtlas)** **OSS** — Local codebase visualization and exploration workflow that can use Ollama-backed analysis.
+- **[Gource](https://github.com/acaudwell/gource)** **OSS** — Version-control history visualizer that renders repository activity as an animated tree.
+- **[Sourcetrail](https://github.com/CoatiSoftware/Sourcetrail)** **OSS** — Interactive source-code graph and symbol-navigation tool; the repository is archived but remains a useful reference implementation.
+- **[CodeSee Maps](https://github.com/Codesee-io/docs-maps)** — Hosted codebase maps and dependency views for navigating software structure; this documentation repository is archived, so verify the current service before adoption.
+- **[CodeScene](https://codescene.com/)** — Commercial behavioral-code analysis platform with visual views of hotspots, dependencies and knowledge distribution.
 
 ## Open-source tools and agent skills
 
