@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import re
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -33,18 +34,24 @@ def check(url: str) -> tuple[str, str]:
         "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36"
     }
-    for method in ("GET", "HEAD"):
-        try:
-            request = Request(url, method=method, headers=headers)
-            with urlopen(request, timeout=10) as response:
-                return str(response.status), response.geturl()
-        except HTTPError as exc:
-            if method == "GET":
-                return f"HTTP {exc.code}", url
-        except (URLError, TimeoutError, OSError) as exc:
-            if method == "GET":
-                return type(exc).__name__, url
-    return "unknown", url
+    last_status = "unknown"
+    for attempt in range(3):
+        for method in ("GET", "HEAD"):
+            try:
+                request = Request(url, method=method, headers=headers)
+                with urlopen(request, timeout=10) as response:
+                    return str(response.status), response.geturl()
+            except HTTPError as exc:
+                last_status = f"HTTP {exc.code}"
+                # Retry transient rate limits and server errors; preserve a
+                # single fast result for permanent 4xx responses.
+                if method == "GET" and not (exc.code == 429 or exc.code >= 500):
+                    return last_status, url
+            except (URLError, TimeoutError, OSError) as exc:
+                last_status = type(exc).__name__
+        if attempt < 2:
+            time.sleep(0.25 * (attempt + 1))
+    return last_status, url
 
 
 def main(argv: list[str]) -> int:
