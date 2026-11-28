@@ -28,7 +28,14 @@ Generic coding assistants, screenshot understanding without code output, and vis
    python scripts/check_links.py README.md
    ```
 
-8. For a new research paper, include the canonical arXiv/OpenReview/venue page. For a new project, include the repository and license when the license is easy to verify.
+8. Open-source Products use the reference format: a numbered entry, a live `shields.io/github/stars/OWNER/REPO` badge, `[[code]]`/`[[docs]]`/`[[paper]]` links, and a short italic description. Keep the main list ordered by stars; smaller or newer projects belong in Emerging projects.
+9. Use English prose throughout the README. Keep source titles and product names in their original form only when needed for identification.
+10. For a new research paper, include the canonical arXiv/OpenReview/venue page. For a new project, include the repository and license when the license is easy to verify.
+11. Before submitting a Products change, run:
+
+    ```bash
+    GITHUB_TOKEN=... python scripts/check_star_order.py README.md
+    ```
 
 ## Pull requests
 
