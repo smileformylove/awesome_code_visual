@@ -14,7 +14,7 @@
    <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
    <a href="https://github.com/smileformylove/awesome_code_visual"><img src="https://img.shields.io/github/last-commit/smileformylove/awesome_code_visual" alt="Last Commit"></a>
-   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-540%20checked-blue.svg" alt="Links checked"></a>
+   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-548%20checked-blue.svg" alt="Links checked"></a>
 </p>
 
 ---
@@ -41,7 +41,7 @@
   - Descriptions are factual and concise; primary paper, repository, documentation or first-party product sources are preferred.
   - Visual fidelity, rendering success, interaction correctness and code quality are separate outcomes.
   - Archived projects are moved to <a href="#archival">Archival</a> with a neutral status label.
-  - Links were checked with <code>python scripts/check_links.py README.md</code> on 2026-11-29; see the <a href="docs/VALIDATION.md">validation report</a>.
+  - Links were checked with <code>python scripts/check_links.py README.md</code> on 2026-11-30; see the <a href="docs/VALIDATION.md">validation report</a>.
 
 </details>
 
@@ -729,6 +729,7 @@ A single view does not uniquely reveal hidden geometry. These systems infer unse
 - **[Render Structure Uncertainty](https://neurips.cc/virtual/2026/poster/154842)** — Post-generation HTML repair that identifies uncertain DOM regions, renders local candidates and reranks repairs against a target screenshot.
 - **[VinciCoder](https://arxiv.org/abs/2511.00391)** — Coarse-to-fine visual reinforcement learning for multimodal code generation where textual metrics can disagree with visual equivalence.
 - **[VF-Coder](https://arxiv.org/abs/2604.19750)** · [code](https://github.com/leozhilin/VF_Coder) ![Star](https://img.shields.io/github/stars/leozhilin/VF_Coder.svg?style=social&label=Star) — Vision-feedback multi-agent GUI debugging system released with InteractGUI Bench and executable interaction checks.
+- **[VibeVideoAgent](https://arxiv.org/abs/2611.34237)** · [code](https://github.com/Kling-Keye/VibeVideoAgent) ![Star](https://img.shields.io/github/stars/Kling-Keye/VibeVideoAgent.svg?style=social&label=Star) — Training-free MCP perceptual loop for code-driven video authoring, with staged previews, multimodal requirement checks and revision comparisons.
 
 ### Visual editing and source grounding
 
@@ -831,6 +832,7 @@ These tools turn source code, dependency data or a system description into navig
 
 - **[Playwright MCP](https://github.com/microsoft/playwright-mcp) ![Star](https://img.shields.io/github/stars/microsoft/playwright-mcp.svg?style=social&label=Star)** — Browser interaction, accessibility snapshots and screenshots for agent workflows.
 - **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) ![Star](https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp.svg?style=social&label=Star)** — Live Chrome screenshots, console/network/performance evidence and debugging actions.
+- **[VibeVideoAgent](https://github.com/Kling-Keye/VibeVideoAgent) ![Star](https://img.shields.io/github/stars/Kling-Keye/VibeVideoAgent.svg?style=social&label=Star)** — MCP server that lets Claude Code and Codex inspect video drafts, check visual/audio requirements, compare revisions and run local media probes.
 - **[AgentVision](https://github.com/amitpatole/agent-vision) ![Star](https://img.shields.io/github/stars/amitpatole/agent-vision.svg?style=social&label=Star)** — Render → see → report → fix → re-render → diff loop for coding agents.
 - **[visualise](https://github.com/bentossell/visualise) ![Star](https://img.shields.io/github/stars/bentossell/visualise.svg?style=social&label=Star)** — Agent skill for rendering inline SVG diagrams, HTML widgets, charts and explainers.
 - **[diagram-design-skill](https://github.com/luffy666code/diagram-design-skill) ![Star](https://img.shields.io/github/stars/luffy666code/diagram-design-skill.svg?style=social&label=Star)** — Agent skill that writes self-contained accessible HTML/SVG diagrams with optional validation.
@@ -868,6 +870,7 @@ These tools turn source code, dependency data or a system description into navig
 - **[Frontier3DBench](https://arxiv.org/abs/2611.09017)** — 3D generation benchmark spanning objects, scenes and interactive worlds with appearance, structure and behavior evaluation.
 - **[IChart2Code](https://arxiv.org/abs/2609.32413)** — Interactive chart code benchmark with browser execution and visual, data and interaction scores.
 - **[VegaChat](https://arxiv.org/abs/2601.15385)** · [artifacts](https://zenodo.org/records/17062309) — NL2VIS framework with deterministic specification scores and image-based visual scores.
+- **[VibeVideoBench](https://arxiv.org/abs/2610.35864)** · [project](https://vibevideobench.github.io/) · [dataset](https://huggingface.co/datasets/diaomuxi/vibevideobench) · [code](https://github.com/vibevideobench/vibevideobench) ![Star](https://img.shields.io/github/stars/vibevideobench/vibevideobench.svg?style=social&label=Star) — 239-task code-driven video benchmark with requirement-linked checks and multimodal quality rubrics; evaluation code is Apache-2.0 and task data CC BY-NC-SA 4.0.
 - **[RealChart2Code](https://github.com/Speakn0w/RealChart2Code) ![Star](https://img.shields.io/github/stars/Speakn0w/RealChart2Code.svg?style=social&label=Star)** — Real-world chart replication, reproduction and refinement benchmark across seven chart categories and five libraries.
 - **[Chart2Code-Benchmark](https://github.com/CSU-JPG/Chart2Code) ![Star](https://img.shields.io/github/stars/CSU-JPG/Chart2Code.svg?style=social&label=Star)** — Hierarchical benchmark for chart reproduction, editing and long-table-to-chart generation.
 - **[UIBenchKit](https://github.com/chinh02/UIBenchKit) ![Star](https://img.shields.io/github/stars/chinh02/UIBenchKit.svg?style=social&label=Star)** · [project](https://uibenchkit.com/) — Design-to-code evaluation toolkit with Playwright rendering, CLIP, code similarity and block-level visual metrics.
