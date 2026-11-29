@@ -18,7 +18,7 @@ Generic coding assistants, screenshot understanding without code output, and vis
 
 1. Prefer the primary paper, official project repository, official documentation, or first-party announcement.
 2. Keep each description factual and short (roughly 25 words or fewer). State the input, output, and distinctive mechanism; avoid unsupported rankings.
-3. Include a direct code, dataset, paper, or documentation link when one exists. Mark open-source entries **OSS**.
+3. Include direct code, dataset, paper, or documentation links when available. Add a live GitHub star badge beside each public GitHub repository link.
 4. Separate visual fidelity, rendering success, interaction correctness, and code quality. Do not imply that one metric proves another.
 5. If a product has a documented limitation, record it rather than inferring capabilities from a demo video.
 6. Keep one entry in the section that best describes its primary contribution. Link related implementation or dataset resources from that entry.

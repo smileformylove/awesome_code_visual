@@ -4,9 +4,9 @@
 
 ## What was checked
 
-- 447 unique HTTP(S) URLs were extracted from `README.md`.
+- 540 unique HTTP(S) URLs were extracted from `README.md`.
 - The link checker used concurrent `GET` requests with a browser user agent, a `HEAD` fallback, and retries for transient network, rate-limit and server errors; it follows redirects with a 10-second timeout.
-- Result at review time: **447 resolved, 0 requiring manual review**.
+- Result at review time: **540 resolved, 0 requiring manual review**.
 - The checker confirms URL resolution only. It does not certify a paper's claims, repository health, license compatibility, product pricing, or current feature availability.
 
 ## Source mix
@@ -15,7 +15,7 @@
 | --- | ---: |
 | GitHub | 179 |
 | arXiv | 91 |
-| Shields badges | 86 |
+| Shields badges | 179 |
 | Hugging Face | 4 |
 | ACL Anthology | 3 |
 | Other first-party sites | 84 |
@@ -27,7 +27,7 @@
 - Open-source entries link to the repository rather than a secondary roundup. The project description is limited to documented behavior.
 - Hosted products are separated from research and open source because their capabilities and terms change independently.
 - The [Awesome Visual Coding](https://github.com/kissshhot/Awesome-Visual-Coding) index was used as a discovery cross-list, then entries were rechecked against their primary sources and expanded with code-driven rendering, architecture visualization, single-image-to-3D repositories and additional regional resources.
-- The 63 numbered Open-Source products were sorted against live GitHub star counts on the review date; 20 projects below 100 stars are in the collapsed Emerging projects group.
+- The 63 numbered Open-Source products were sorted against live GitHub star counts on the review date; 20 projects below 100 stars are in the collapsed Emerging projects group. Other GitHub repository links carry live star badges; GitLab stars are shown as a dated count because Shields.io does not support GitLab star badges in Markdown images.
 
 Run the check again before publishing updates:
 

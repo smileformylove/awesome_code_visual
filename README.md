@@ -7,14 +7,14 @@
 </p>
 
 <p align="center">
-   👀 <b>Open-source</b> resources are marked in bold and linked to their source repositories.
+   ⭐ GitHub repository references include live star badges; license terms may differ across code, weights and assets.
 </p>
 
 <p align="center">
    <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
    <a href="https://github.com/smileformylove/awesome_code_visual"><img src="https://img.shields.io/github/last-commit/smileformylove/awesome_code_visual" alt="Last Commit"></a>
-   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-447%20checked-blue.svg" alt="Links checked"></a>
+   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-540%20checked-blue.svg" alt="Links checked"></a>
 </p>
 
 ---
@@ -35,7 +35,7 @@
 <details>
   <summary>📋 <b>How this list is curated</b></summary>
 
-  - Open-source Products are ordered by current GitHub star count. The live star badge is the current signal; ordering is not a quality ranking or endorsement.
+  - GitHub repository references include live star badges. Open-source Products are ordered by current GitHub star count; ordering is not a quality ranking or endorsement.
   - Projects with fewer than 100 stars are placed in a collapsed <b>Emerging projects</b> section. The Products block is a curated shortlist; topical sections contain additional tools and references.
   - <b>Bold</b> marks open-source resources with a public repository.
   - Descriptions are factual and concise; primary paper, repository, documentation or first-party product sources are preferred.
@@ -566,8 +566,8 @@ _Ordered by current GitHub stars. Star badges are live and change over time; thi
 
 ### Archival
 
-- **[Sourcetrail](https://github.com/CoatiSoftware/Sourcetrail)** — Archived interactive source-code graph and symbol-navigation tool.
-- **[CodeSee Maps documentation](https://github.com/Codesee-io/docs-maps)** — Archived documentation repository for a hosted codebase-mapping service.
+- **[Sourcetrail](https://github.com/CoatiSoftware/Sourcetrail) ![Star](https://img.shields.io/github/stars/CoatiSoftware/Sourcetrail.svg?style=social&label=Star)** — Archived interactive source-code graph and symbol-navigation tool.
+- **[CodeSee Maps documentation](https://github.com/Codesee-io/docs-maps) ![Star](https://img.shields.io/github/stars/Codesee-io/docs-maps.svg?style=social&label=Star)** — Archived documentation repository for a hosted codebase-mapping service.
 
 ## 🎨 Code → Visual Rendering
 
@@ -575,101 +575,101 @@ These projects treat source code or a declarative specification as the visual so
 
 ### Diagram-as-code and structured graphics
 
-- **[Mermaid](https://github.com/mermaid-js/mermaid)** **OSS** — Markdown-inspired syntax for flowcharts, sequence diagrams, state diagrams, architecture diagrams and more; renders in browsers and documentation systems.
-- **[PlantUML](https://github.com/plantuml/plantuml)** **OSS** — Text-based UML and diagram language with command-line and server renderers.
-- **[Graphviz](https://graphviz.org/)** **OSS** — Graph description language and layout/rendering tools for dependency, network and graph diagrams; source: [repository](https://gitlab.com/graphviz/graphviz).
-- **[D2](https://github.com/terrastruct/d2)** **OSS** — Diagram scripting language with a compiler, layout engines, themes, animation and SVG/PNG output.
-- **[Excalidraw](https://github.com/excalidraw/excalidraw)** **OSS** — Hand-drawn-style canvas with a serializable scene format and embeddable React components.
-- **[tldraw](https://github.com/tldraw/tldraw)** **OSS** — Infinite canvas SDK for building collaborative, programmable whiteboards and diagram editors.
-- **[React Flow](https://github.com/xyflow/xyflow)** **OSS** — React component library for node-based editors, workflow builders and interactive diagrams.
-- **[Rough.js](https://github.com/rough-stuff/rough)** **OSS** — SVG and Canvas primitives rendered with a hand-drawn aesthetic, useful for explainers and sketch-style diagrams.
-- **[SVG.js](https://github.com/svgdotjs/svg.js)** **OSS** — Lightweight JavaScript library for manipulating and animating SVG.
-- **[Vega](https://github.com/vega/vega) / [Vega-Lite](https://github.com/vega/vega-lite)** **OSS** — Declarative JSON grammars that compile data and interaction specifications into SVG, Canvas or scene graphs.
-- **[Observable Plot](https://github.com/observablehq/plot)** **OSS** — Concise JavaScript grammar for exploratory data visualizations rendered as SVG.
-- **[Apache ECharts](https://github.com/apache/echarts)** **OSS** — Browser charting library with interactive SVG/Canvas rendering and a declarative option model.
-- **[OpenPlotAgent](https://github.com/plll4zzx/open-plot-agent)** **OSS** — Conversational plotting workflow that generates scripts, renders SVG and lets users edit chart properties through the visual output.
-- **[vivid-figures-skill](https://github.com/SillyRoot/vivid-figures-skill)** **OSS** — Agent skill for producing publication-oriented charts together with editable plotting source.
-- **[D3.js](https://github.com/d3/d3)** **OSS** — Composable toolkit for data-driven HTML, SVG and Canvas visualizations.
-- **[Plotly.js](https://github.com/plotly/plotly.js)** **OSS** — Declarative JavaScript charting library with statistical, 3D, map and WebGL renderers.
-- **[deck.gl](https://github.com/visgl/deck.gl)** **OSS** — GPU-accelerated WebGL/WebGPU layers for large-scale data and geospatial visualization.
-- **[AntV G2](https://github.com/antvis/G2)** **OSS** — Declarative grammar-based visualization library for interactive charts.
-- **[AntV G6](https://github.com/antvis/G6)** **OSS** — Graph visualization engine with interactive layouts, analysis and editing.
-- **[Cytoscape.js](https://github.com/cytoscape/cytoscape.js)** **OSS** — Graph theory and network visualization library with interactive analysis APIs.
-- **[AntV Infographic](https://github.com/antvis/Infographic)** **OSS** — Declarative infographic framework with templates, an editor, agent skill and high-quality SVG output.
-- **[AntV AVA](https://github.com/antvis/AVA)** **OSS** — AI-assisted chart recommendation and visualization syntax generation toolkit.
-- **[AntV GPT-Vis](https://github.com/antvis/GPT-Vis)** **OSS** — AI-native declarative chart syntax and renderer for data-driven visual responses.
-- **[microsoft/flint-chart](https://github.com/microsoft/flint-chart)** **OSS** — Semantic MCP chart server with unified chart input, local PNG/SVG rendering and a live MCP App view.
+- **[Mermaid](https://github.com/mermaid-js/mermaid) ![Star](https://img.shields.io/github/stars/mermaid-js/mermaid.svg?style=social&label=Star)** — Markdown-inspired syntax for flowcharts, sequence diagrams, state diagrams, architecture diagrams and more; renders in browsers and documentation systems.
+- **[PlantUML](https://github.com/plantuml/plantuml) ![Star](https://img.shields.io/github/stars/plantuml/plantuml.svg?style=social&label=Star)** — Text-based UML and diagram language with command-line and server renderers.
+- **[Graphviz](https://graphviz.org/)** — Graph description language and layout/rendering tools for dependency, network and graph diagrams; source: [repository](https://gitlab.com/graphviz/graphviz) · ⭐ 1,477 GitLab stars (checked 2026-11-29).
+- **[D2](https://github.com/terrastruct/d2) ![Star](https://img.shields.io/github/stars/terrastruct/d2.svg?style=social&label=Star)** — Diagram scripting language with a compiler, layout engines, themes, animation and SVG/PNG output.
+- **[Excalidraw](https://github.com/excalidraw/excalidraw) ![Star](https://img.shields.io/github/stars/excalidraw/excalidraw.svg?style=social&label=Star)** — Hand-drawn-style canvas with a serializable scene format and embeddable React components.
+- **[tldraw](https://github.com/tldraw/tldraw) ![Star](https://img.shields.io/github/stars/tldraw/tldraw.svg?style=social&label=Star)** — Infinite canvas SDK for building collaborative, programmable whiteboards and diagram editors.
+- **[React Flow](https://github.com/xyflow/xyflow) ![Star](https://img.shields.io/github/stars/xyflow/xyflow.svg?style=social&label=Star)** — React component library for node-based editors, workflow builders and interactive diagrams.
+- **[Rough.js](https://github.com/rough-stuff/rough) ![Star](https://img.shields.io/github/stars/rough-stuff/rough.svg?style=social&label=Star)** — SVG and Canvas primitives rendered with a hand-drawn aesthetic, useful for explainers and sketch-style diagrams.
+- **[SVG.js](https://github.com/svgdotjs/svg.js) ![Star](https://img.shields.io/github/stars/svgdotjs/svg.js.svg?style=social&label=Star)** — Lightweight JavaScript library for manipulating and animating SVG.
+- **[Vega](https://github.com/vega/vega) ![Star](https://img.shields.io/github/stars/vega/vega.svg?style=social&label=Star) / [Vega-Lite](https://github.com/vega/vega-lite) ![Star](https://img.shields.io/github/stars/vega/vega-lite.svg?style=social&label=Star)** — Declarative JSON grammars that compile data and interaction specifications into SVG, Canvas or scene graphs.
+- **[Observable Plot](https://github.com/observablehq/plot) ![Star](https://img.shields.io/github/stars/observablehq/plot.svg?style=social&label=Star)** — Concise JavaScript grammar for exploratory data visualizations rendered as SVG.
+- **[Apache ECharts](https://github.com/apache/echarts) ![Star](https://img.shields.io/github/stars/apache/echarts.svg?style=social&label=Star)** — Browser charting library with interactive SVG/Canvas rendering and a declarative option model.
+- **[OpenPlotAgent](https://github.com/plll4zzx/open-plot-agent) ![Star](https://img.shields.io/github/stars/plll4zzx/open-plot-agent.svg?style=social&label=Star)** — Conversational plotting workflow that generates scripts, renders SVG and lets users edit chart properties through the visual output.
+- **[vivid-figures-skill](https://github.com/SillyRoot/vivid-figures-skill) ![Star](https://img.shields.io/github/stars/SillyRoot/vivid-figures-skill.svg?style=social&label=Star)** — Agent skill for producing publication-oriented charts together with editable plotting source.
+- **[D3.js](https://github.com/d3/d3) ![Star](https://img.shields.io/github/stars/d3/d3.svg?style=social&label=Star)** — Composable toolkit for data-driven HTML, SVG and Canvas visualizations.
+- **[Plotly.js](https://github.com/plotly/plotly.js) ![Star](https://img.shields.io/github/stars/plotly/plotly.js.svg?style=social&label=Star)** — Declarative JavaScript charting library with statistical, 3D, map and WebGL renderers.
+- **[deck.gl](https://github.com/visgl/deck.gl) ![Star](https://img.shields.io/github/stars/visgl/deck.gl.svg?style=social&label=Star)** — GPU-accelerated WebGL/WebGPU layers for large-scale data and geospatial visualization.
+- **[AntV G2](https://github.com/antvis/G2) ![Star](https://img.shields.io/github/stars/antvis/G2.svg?style=social&label=Star)** — Declarative grammar-based visualization library for interactive charts.
+- **[AntV G6](https://github.com/antvis/G6) ![Star](https://img.shields.io/github/stars/antvis/G6.svg?style=social&label=Star)** — Graph visualization engine with interactive layouts, analysis and editing.
+- **[Cytoscape.js](https://github.com/cytoscape/cytoscape.js) ![Star](https://img.shields.io/github/stars/cytoscape/cytoscape.js.svg?style=social&label=Star)** — Graph theory and network visualization library with interactive analysis APIs.
+- **[AntV Infographic](https://github.com/antvis/Infographic) ![Star](https://img.shields.io/github/stars/antvis/Infographic.svg?style=social&label=Star)** — Declarative infographic framework with templates, an editor, agent skill and high-quality SVG output.
+- **[AntV AVA](https://github.com/antvis/AVA) ![Star](https://img.shields.io/github/stars/antvis/AVA.svg?style=social&label=Star)** — AI-assisted chart recommendation and visualization syntax generation toolkit.
+- **[AntV GPT-Vis](https://github.com/antvis/GPT-Vis) ![Star](https://img.shields.io/github/stars/antvis/GPT-Vis.svg?style=social&label=Star)** — AI-native declarative chart syntax and renderer for data-driven visual responses.
+- **[microsoft/flint-chart](https://github.com/microsoft/flint-chart) ![Star](https://img.shields.io/github/stars/microsoft/flint-chart.svg?style=social&label=Star)** — Semantic MCP chart server with unified chart input, local PNG/SVG rendering and a live MCP App view.
 
 ### Code-driven animation, video and 3D
 
-- **[Manim Community](https://github.com/ManimCommunity/manim)** **OSS** — Python engine for programmatic mathematical animations and explanatory scenes.
-- **[Motion Canvas](https://github.com/motion-canvas/motion-canvas)** **OSS** — TypeScript library and editor for code-driven 2D animations with live preview.
-- **[Remotion](https://github.com/remotion-dev/remotion)** **OSS** — React-based video creation framework that renders compositions from code and data.
-- **[p5.js](https://github.com/processing/p5.js)** **OSS** — JavaScript creative-coding library for interactive 2D graphics, animation and audiovisual sketches.
-- **[Three.js](https://github.com/mrdoob/three.js)** **OSS** — JavaScript 3D engine for rendering scenes in WebGL/WebGPU and related browser APIs.
-- **[PixiJS](https://github.com/pixijs/pixijs)** **OSS** — High-performance 2D rendering engine for interactive graphics and games.
-- **[llm-programmatic-image-gen](https://github.com/vidanov/llm-programmatic-image-gen)** **OSS** — Examples and tooling for having an LLM write rendering programs and execute them through image-generation engines.
-- **[GenClaw](https://github.com/yejy53/GenClaw)** **OSS** — Code-driven agentic image generation using executable SVG, HTML/CSS, Python and lightweight 3D sketches with render/verify/debug loops.
-- **[svgent](https://github.com/zakideee/svgent)** **OSS** — Scriptable agent sessions rendered and exported as SVG, PNG, WebP, GIF or MP4 through a browser studio and CLI.
-- **[PaperBanana](https://github.com/dwzhu-pku/PaperBanana)** **OSS** — Agentic framework for publication-ready methodology diagrams and statistical plots with iterative visual refinement.
+- **[Manim Community](https://github.com/ManimCommunity/manim) ![Star](https://img.shields.io/github/stars/ManimCommunity/manim.svg?style=social&label=Star)** — Python engine for programmatic mathematical animations and explanatory scenes.
+- **[Motion Canvas](https://github.com/motion-canvas/motion-canvas) ![Star](https://img.shields.io/github/stars/motion-canvas/motion-canvas.svg?style=social&label=Star)** — TypeScript library and editor for code-driven 2D animations with live preview.
+- **[Remotion](https://github.com/remotion-dev/remotion) ![Star](https://img.shields.io/github/stars/remotion-dev/remotion.svg?style=social&label=Star)** — React-based video creation framework that renders compositions from code and data.
+- **[p5.js](https://github.com/processing/p5.js) ![Star](https://img.shields.io/github/stars/processing/p5.js.svg?style=social&label=Star)** — JavaScript creative-coding library for interactive 2D graphics, animation and audiovisual sketches.
+- **[Three.js](https://github.com/mrdoob/three.js) ![Star](https://img.shields.io/github/stars/mrdoob/three.js.svg?style=social&label=Star)** — JavaScript 3D engine for rendering scenes in WebGL/WebGPU and related browser APIs.
+- **[PixiJS](https://github.com/pixijs/pixijs) ![Star](https://img.shields.io/github/stars/pixijs/pixijs.svg?style=social&label=Star)** — High-performance 2D rendering engine for interactive graphics and games.
+- **[llm-programmatic-image-gen](https://github.com/vidanov/llm-programmatic-image-gen) ![Star](https://img.shields.io/github/stars/vidanov/llm-programmatic-image-gen.svg?style=social&label=Star)** — Examples and tooling for having an LLM write rendering programs and execute them through image-generation engines.
+- **[GenClaw](https://github.com/yejy53/GenClaw) ![Star](https://img.shields.io/github/stars/yejy53/GenClaw.svg?style=social&label=Star)** — Code-driven agentic image generation using executable SVG, HTML/CSS, Python and lightweight 3D sketches with render/verify/debug loops.
+- **[svgent](https://github.com/zakideee/svgent) ![Star](https://img.shields.io/github/stars/zakideee/svgent.svg?style=social&label=Star)** — Scriptable agent sessions rendered and exported as SVG, PNG, WebP, GIF or MP4 through a browser studio and CLI.
+- **[PaperBanana](https://github.com/dwzhu-pku/PaperBanana) ![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana.svg?style=social&label=Star)** — Agentic framework for publication-ready methodology diagrams and statistical plots with iterative visual refinement.
 
 ### Generative and executable UI
 
-- **[CopilotKit](https://github.com/CopilotKit/CopilotKit)** **OSS** — React framework for agentic and generative UI, including components that render model-produced UI states.
-- **[shadcn/ui](https://github.com/shadcn-ui/ui)** **OSS** — Copyable React/Tailwind components often used as the code target for visual UI generators; the project is a component source, not a screenshot-to-code model.
+- **[CopilotKit](https://github.com/CopilotKit/CopilotKit) ![Star](https://img.shields.io/github/stars/CopilotKit/CopilotKit.svg?style=social&label=Star)** — React framework for agentic and generative UI, including components that render model-produced UI states.
+- **[shadcn/ui](https://github.com/shadcn-ui/ui) ![Star](https://img.shields.io/github/stars/shadcn-ui/ui.svg?style=social&label=Star)** — Copyable React/Tailwind components often used as the code target for visual UI generators; the project is a component source, not a screenshot-to-code model.
 
 ### Visual programming and workflow graphs
 
-- **[Flyde](https://github.com/flydelabs/flyde)** **OSS** — Visual programming environment for building data flows that can be embedded in JavaScript/TypeScript applications.
-- **[Node-RED](https://github.com/node-red/node-red)** **OSS** — Flow-based programming tool with a browser editor and deployable runtime for wiring events, APIs and devices.
-- **[Blockly](https://github.com/google/blockly)** **OSS** — Toolkit for building block-based programming editors that generate source code in several target languages.
+- **[Flyde](https://github.com/flydelabs/flyde) ![Star](https://img.shields.io/github/stars/flydelabs/flyde.svg?style=social&label=Star)** — Visual programming environment for building data flows that can be embedded in JavaScript/TypeScript applications.
+- **[Node-RED](https://github.com/node-red/node-red) ![Star](https://img.shields.io/github/stars/node-red/node-red.svg?style=social&label=Star)** — Flow-based programming tool with a browser editor and deployable runtime for wiring events, APIs and devices.
+- **[Blockly](https://github.com/google/blockly) ![Star](https://img.shields.io/github/stars/google/blockly.svg?style=social&label=Star)** — Toolkit for building block-based programming editors that generate source code in several target languages.
 - **[Structurizr](https://structurizr.com/)** — “Diagrams as code” tooling based on the C4 model, with a workspace DSL and multiple diagram renderers.
-- **[Diagrams](https://diagrams.mingrammer.com/)** **OSS** — Python code for cloud-system architecture diagrams using provider icons and Graphviz layout.
-- **[gen-chart](https://github.com/gen-chart/gen-chart)** **OSS** — Agent skill that turns data into polished interactive charts with standalone HTML/SVG and preview output.
-- **[ztd-charts](https://github.com/Junhan2/ztd-charts)** **OSS** — Schema-driven animated React charts with CLI, MCP and agent-skill validation plus SVG/PNG/HTML rendering.
-- **[fframes](https://github.com/dmtrKovalenko/fframes)** **OSS** — Rust/SVG GPU video renderer that emits inspectable visual artifacts for code-driven media workflows.
-- **[motlab](https://github.com/staryone/motlab)** **OSS** — Code-based video engine and agent skill using headless browser/WebCodecs with SVG, PNG and 3D assets.
+- **[Diagrams](https://diagrams.mingrammer.com/)** — Python code for cloud-system architecture diagrams using provider icons and Graphviz layout.
+- **[gen-chart](https://github.com/gen-chart/gen-chart) ![Star](https://img.shields.io/github/stars/gen-chart/gen-chart.svg?style=social&label=Star)** — Agent skill that turns data into polished interactive charts with standalone HTML/SVG and preview output.
+- **[ztd-charts](https://github.com/Junhan2/ztd-charts) ![Star](https://img.shields.io/github/stars/Junhan2/ztd-charts.svg?style=social&label=Star)** — Schema-driven animated React charts with CLI, MCP and agent-skill validation plus SVG/PNG/HTML rendering.
+- **[fframes](https://github.com/dmtrKovalenko/fframes) ![Star](https://img.shields.io/github/stars/dmtrKovalenko/fframes.svg?style=social&label=Star)** — Rust/SVG GPU video renderer that emits inspectable visual artifacts for code-driven media workflows.
+- **[motlab](https://github.com/staryone/motlab) ![Star](https://img.shields.io/github/stars/staryone/motlab.svg?style=social&label=Star)** — Code-based video engine and agent skill using headless browser/WebCodecs with SVG, PNG and 3D assets.
 
 ## 🖼️ Visual → Code Research
 
 ### Foundations and datasets
 
-- **[pix2code](https://arxiv.org/abs/1705.07962)** · [code](https://github.com/tonybeltramelli/pix2code) — CNN/RNN pipeline that predicts a GUI-specific DSL from a screenshot and compiles it to platform code.
+- **[pix2code](https://arxiv.org/abs/1705.07962)** · [code](https://github.com/tonybeltramelli/pix2code) ![Star](https://img.shields.io/github/stars/tonybeltramelli/pix2code.svg?style=social&label=Star) — CNN/RNN pipeline that predicts a GUI-specific DSL from a screenshot and compiles it to platform code.
 - **[ReDraw](https://arxiv.org/abs/1802.02312)** — Reconstructs Android GUI prototypes from mockups by detecting and classifying components, then assembling a hierarchy.
 - **[WebSight](https://arxiv.org/abs/2403.09029)** · [dataset](https://huggingface.co/datasets/HuggingFaceM4/WebSight) — Synthetic screenshot–HTML pairs used to study vision-language fine-tuning for webpage generation.
 - **[WebCode2M / WebCoder](https://arxiv.org/abs/2404.06369)** · [project](https://webcode2m.github.io/) — Real-web screenshot, code and layout collection with a structural TreeBLEU metric and WebCoder baseline.
 - **[Web2Code](https://arxiv.org/abs/2406.20098)** — Webpage/code data with webpage-understanding questions and screenshot-to-HTML evaluation.
 - **[Flame](https://arxiv.org/abs/2503.01619)** — Rendered component data synthesis and vision-language training for image-and-instruction-to-React generation.
 - **[JanusCoder / JanusCoderV](https://arxiv.org/abs/2510.23538)** — Multimodal code-synthesis toolkit and corpus covering visual coding settings such as charts, web UI and code-driven animation.
-- **[Vision2Web](https://arxiv.org/abs/2603.26648)** · [project](https://vision2web-bench.github.io/) · [code](https://github.com/zai-org/Vision2Web) — Hierarchical benchmark spanning static UI-to-code, multi-page frontend reproduction and long-horizon full-stack website development with agent verification.
+- **[Vision2Web](https://arxiv.org/abs/2603.26648)** · [project](https://vision2web-bench.github.io/) · [code](https://github.com/zai-org/Vision2Web) ![Star](https://img.shields.io/github/stars/zai-org/Vision2Web.svg?style=social&label=Star) — Hierarchical benchmark spanning static UI-to-code, multi-page frontend reproduction and long-horizon full-stack website development with agent verification.
 - **[RefCraft](https://arxiv.org/abs/2610.26826)** · [project](https://wangyuchi369.github.io/RefCraft/) — Benchmark for web development from one to five visual references, with keypoint checks, rendering, inspection and iterative refinement.
 
 ### Chart, SVG and visualization code
 
 - **[Chart2SVG](https://arxiv.org/abs/2608.26544)** — Raster-chart-to-editable-SVG generation using chart structure graphs and rendering-aware post-training.
-- **[ChartGen](https://arxiv.org/abs/2507.19492)** · [code](https://github.com/SD122025/ChartGen) — Code-guided synthetic chart generation with large chart-image and plotting-code pairs.
-- **[Chart2NCode / CharLuMA](https://arxiv.org/abs/2604.24559)** · [code](https://github.com/Zhihan72/CharLuMA) — Cross-language chart-to-code generation from charts paired with Python, R and LaTeX scripts.
+- **[ChartGen](https://arxiv.org/abs/2507.19492)** · [code](https://github.com/SD122025/ChartGen) ![Star](https://img.shields.io/github/stars/SD122025/ChartGen.svg?style=social&label=Star) — Code-guided synthetic chart generation with large chart-image and plotting-code pairs.
+- **[Chart2NCode / CharLuMA](https://arxiv.org/abs/2604.24559)** · [code](https://github.com/Zhihan72/CharLuMA) ![Star](https://img.shields.io/github/stars/Zhihan72/CharLuMA.svg?style=social&label=Star) — Cross-language chart-to-code generation from charts paired with Python, R and LaTeX scripts.
 
 ### Screenshot, sketch and design to code
 
-- **[Design2Code](https://arxiv.org/abs/2403.03163)** · [code](https://github.com/NoviScl/Design2Code) — Benchmark for reconstructing real webpages from screenshots with visual and element-level evaluation.
-- **[DCGen](https://arxiv.org/abs/2406.16386)** · [code](https://github.com/WebPAI/DCGen) — Recursively divides screenshots into regions, generates code for subregions and assembles the result.
+- **[Design2Code](https://arxiv.org/abs/2403.03163)** · [code](https://github.com/NoviScl/Design2Code) ![Star](https://img.shields.io/github/stars/NoviScl/Design2Code.svg?style=social&label=Star) — Benchmark for reconstructing real webpages from screenshots with visual and element-level evaluation.
+- **[DCGen](https://arxiv.org/abs/2406.16386)** · [code](https://github.com/WebPAI/DCGen) ![Star](https://img.shields.io/github/stars/WebPAI/DCGen.svg?style=social&label=Star) — Recursively divides screenshots into regions, generates code for subregions and assembles the result.
 - **[UICoder](https://arxiv.org/abs/2406.07739)** — Compiles and renders SwiftUI candidates; uses visual scores for data selection and preference learning.
 - **[Sketch2Code](https://arxiv.org/abs/2410.16232)** — Evaluates rough-sketch-to-webpage generation with simulated multi-turn user interaction.
 - **[Interaction2Code](https://arxiv.org/abs/2411.03292)** — Studies interactive webpage generation from visual prototypes and interaction-specific failure modes.
-- **[ComUICoder](https://arxiv.org/abs/2602.19276)** · [code](https://github.com/WebPAI/ComUICoder) — Component-based reusable UI generation using semantic segmentation, graph merging and element-wise visual feedback.
+- **[ComUICoder](https://arxiv.org/abs/2602.19276)** · [code](https://github.com/WebPAI/ComUICoder) ![Star](https://img.shields.io/github/stars/WebPAI/ComUICoder.svg?style=social&label=Star) — Component-based reusable UI generation using semantic segmentation, graph merging and element-wise visual feedback.
 - **[DesignCoder](https://arxiv.org/abs/2506.13663)** — Combines screenshots and design metadata for component grouping, hierarchy inference and React Native generation with localized visual repair.
 - **[ScreenCoder](https://arxiv.org/abs/2507.22827)** — Separates screenshot-to-code into visual grounding, layout planning and code-generation agents.
 - **[LaTCoder](https://arxiv.org/abs/2508.03560)** — Uses Layout-as-Thought and region decomposition to generate and assemble webpage code.
 - **[WebMMU](https://arxiv.org/abs/2508.16763)** — Multilingual website understanding benchmark with mockup/sketch-to-HTML/CSS and screenshot-based editing tasks.
-- **[GUIDE](https://arxiv.org/abs/2502.21068)** · [code](https://github.com/GUIDE-Prototyper/GUIDE) — Decomposes GUI generation into requirements, component retrieval and editable prototype construction with Figma integration.
+- **[GUIDE](https://arxiv.org/abs/2502.21068)** · [code](https://github.com/GUIDE-Prototyper/GUIDE) ![Star](https://img.shields.io/github/stars/GUIDE-Prototyper/GUIDE.svg?style=social&label=Star) — Decomposes GUI generation into requirements, component retrieval and editable prototype construction with Figma integration.
 - **[IWR-Bench](https://arxiv.org/abs/2509.24709)** — Video-and-asset-to-webpage benchmark that evaluates functional correctness and visual fidelity across interactive user journeys.
 - **[WebVIA](https://arxiv.org/abs/2511.06251)** — Explores webpages through screenshots and DOM states, generates interactive frontend code and validates state transitions.
 - **[UniCoder](https://arxiv.org/abs/2606.31732)** — Unified visual-to-code generation with symbolic rewards and reference-guided optimization across charts, vector graphics and webpages.
-- **[UI2App](https://arxiv.org/abs/2607.06306)** · [project](https://chenmancm169.github.io/UI2App-ProjectPage/) · [code](https://github.com/chenmancm169/UI2App) — Benchmark for inferring executable web-app interactions from screenshots, including functional and visual evaluation.
+- **[UI2App](https://arxiv.org/abs/2607.06306)** · [project](https://chenmancm169.github.io/UI2App-ProjectPage/) · [code](https://github.com/chenmancm169/UI2App) ![Star](https://img.shields.io/github/stars/chenmancm169/UI2App.svg?style=social&label=Star) — Benchmark for inferring executable web-app interactions from screenshots, including functional and visual evaluation.
 - **[WidgetGen](https://arxiv.org/abs/2608.12611)** — Tool-grounded visual widget generation that extracts text, color, layout and chart evidence before producing JSX.
 - **[UI-UG 2](https://arxiv.org/abs/2611.00926)** — Render-aware mobile UI understanding and generation with fine-grained supervision, a UI DSL and reinforcement learning.
-- **[A11yn](https://arxiv.org/abs/2510.13914)** · [code](https://github.com/jeffrobot/A11yn) — Accessibility-aware UI generation trained with rendered web interfaces and Axe/WCAG audit rewards.
+- **[A11yn](https://arxiv.org/abs/2510.13914)** · [code](https://github.com/jeffrobot/A11yn) ![Star](https://img.shields.io/github/stars/jeffrobot/A11yn.svg?style=social&label=Star) — Accessibility-aware UI generation trained with rendered web interfaces and Axe/WCAG audit rewards.
 - **[UI2Code^N](https://arxiv.org/abs/2511.08195)** — Models drafting, polishing and local edits as code updates conditioned on visual execution feedback.
 - **[Widget2Code](https://arxiv.org/abs/2512.19918)** · [project](https://djanghao.github.io/widget2code/) — Converts visual widgets into React/HTML/CSS through a widget-level multimodal pipeline.
 - **[Figma2Code](https://arxiv.org/abs/2604.13648)** — Uses Figma metadata, assets and screenshots for multimodal design-to-code generation.
@@ -681,33 +681,33 @@ A single view does not uniquely reveal hidden geometry. These systems infer unse
 
 ### Object-centered mesh and asset generation
 
-- **[TripoSR](https://github.com/VAST-AI-Research/TripoSR)** · [paper](https://arxiv.org/abs/2403.02151) — Fast feed-forward object mesh reconstruction from one image, with optional texture baking.
-- **[Wonder3D](https://github.com/xxlong0/Wonder3D)** · [paper](https://arxiv.org/abs/2310.15008) — Generates consistent color images and normal maps for multiple views, then fuses them into a textured mesh.
-- **[One-2-3-45](https://github.com/One-2-3-45/One-2-3-45)** · [paper](https://arxiv.org/abs/2306.16928) — Synthesizes views from one image and reconstructs a textured 3D mesh.
-- **[OpenLRM](https://github.com/3DTopia/OpenLRM)** · [paper](https://arxiv.org/abs/2311.04400) — Open implementation of a large reconstruction model for single-image-to-3D; released weights are non-commercial.
-- **[InstantMesh](https://github.com/TencentARC/InstantMesh)** · [paper](https://arxiv.org/abs/2404.07191) — Produces sparse views and reconstructs a mesh with a feed-forward large reconstruction model.
-- **[Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d)** — Fast single-image mesh generation with UV unwrapping, texture baking and material parameters; model access is gated.
-- **[SPAR3D](https://github.com/Stability-AI/stable-point-aware-3d)** · [paper](https://arxiv.org/abs/2501.04689) — Adds an image-derived, editable point cloud to improve single-image object reconstruction, especially on the back side; model access is gated.
-- **[Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)** — Two-stage image-to-3D shape and PBR material generation under Tencent's custom model terms.
-- **[TripoSG](https://github.com/VAST-AI-Research/TripoSG)** · [paper](https://arxiv.org/abs/2502.06608) — High-fidelity image-conditioned 3D shape generation with rectified-flow transformers.
-- **[TRELLIS](https://github.com/microsoft/TRELLIS)** · [paper](https://arxiv.org/abs/2412.01506) — Image-to-3D generation through structured 3D latents, with multiple asset representations and decoders.
-- **[TRELLIS.2](https://github.com/microsoft/TRELLIS.2)** — High-fidelity single-image asset generation with complex geometry and PBR surface attributes.
-- **[Pixal3D](https://github.com/TencentARC/Pixal3D)** · [paper](https://arxiv.org/abs/2605.10922) — Pixel-aligned generation of a 3D mesh from one image, with GLB output.
+- **[TripoSR](https://github.com/VAST-AI-Research/TripoSR) ![Star](https://img.shields.io/github/stars/VAST-AI-Research/TripoSR.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2403.02151) — Fast feed-forward object mesh reconstruction from one image, with optional texture baking.
+- **[Wonder3D](https://github.com/xxlong0/Wonder3D) ![Star](https://img.shields.io/github/stars/xxlong0/Wonder3D.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2310.15008) — Generates consistent color images and normal maps for multiple views, then fuses them into a textured mesh.
+- **[One-2-3-45](https://github.com/One-2-3-45/One-2-3-45) ![Star](https://img.shields.io/github/stars/One-2-3-45/One-2-3-45.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2306.16928) — Synthesizes views from one image and reconstructs a textured 3D mesh.
+- **[OpenLRM](https://github.com/3DTopia/OpenLRM) ![Star](https://img.shields.io/github/stars/3DTopia/OpenLRM.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2311.04400) — Open implementation of a large reconstruction model for single-image-to-3D; released weights are non-commercial.
+- **[InstantMesh](https://github.com/TencentARC/InstantMesh) ![Star](https://img.shields.io/github/stars/TencentARC/InstantMesh.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2404.07191) — Produces sparse views and reconstructs a mesh with a feed-forward large reconstruction model.
+- **[Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d) ![Star](https://img.shields.io/github/stars/Stability-AI/stable-fast-3d.svg?style=social&label=Star)** — Fast single-image mesh generation with UV unwrapping, texture baking and material parameters; model access is gated.
+- **[SPAR3D](https://github.com/Stability-AI/stable-point-aware-3d) ![Star](https://img.shields.io/github/stars/Stability-AI/stable-point-aware-3d.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2501.04689) — Adds an image-derived, editable point cloud to improve single-image object reconstruction, especially on the back side; model access is gated.
+- **[Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) ![Star](https://img.shields.io/github/stars/Tencent-Hunyuan/Hunyuan3D-2.1.svg?style=social&label=Star)** — Two-stage image-to-3D shape and PBR material generation under Tencent's custom model terms.
+- **[TripoSG](https://github.com/VAST-AI-Research/TripoSG) ![Star](https://img.shields.io/github/stars/VAST-AI-Research/TripoSG.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2502.06608) — High-fidelity image-conditioned 3D shape generation with rectified-flow transformers.
+- **[TRELLIS](https://github.com/microsoft/TRELLIS) ![Star](https://img.shields.io/github/stars/microsoft/TRELLIS.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2412.01506) — Image-to-3D generation through structured 3D latents, with multiple asset representations and decoders.
+- **[TRELLIS.2](https://github.com/microsoft/TRELLIS.2) ![Star](https://img.shields.io/github/stars/microsoft/TRELLIS.2.svg?style=social&label=Star)** — High-fidelity single-image asset generation with complex geometry and PBR surface attributes.
+- **[Pixal3D](https://github.com/TencentARC/Pixal3D) ![Star](https://img.shields.io/github/stars/TencentARC/Pixal3D.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2605.10922) — Pixel-aligned generation of a 3D mesh from one image, with GLB output.
 
 ### 3D Gaussian representations and nearby-view synthesis
 
-- **[SHARP](https://github.com/apple-aiml-research/ml-sharp)** · [paper](https://arxiv.org/abs/2512.10685) · [project](https://apple.github.io/ml-sharp/) — Predicts a 3D Gaussian scene from one photograph for photorealistic nearby-view rendering; it does not produce a full object mesh.
-- **[TripoSplat](https://github.com/VAST-AI-Research/TripoSplat)** · [paper](https://arxiv.org/abs/2605.16355) — Converts one image into a variable-density 3D Gaussian asset rather than a polygon mesh.
+- **[SHARP](https://github.com/apple-aiml-research/ml-sharp) ![Star](https://img.shields.io/github/stars/apple-aiml-research/ml-sharp.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2512.10685) · [project](https://apple.github.io/ml-sharp/) — Predicts a 3D Gaussian scene from one photograph for photorealistic nearby-view rendering; it does not produce a full object mesh.
+- **[TripoSplat](https://github.com/VAST-AI-Research/TripoSplat) ![Star](https://img.shields.io/github/stars/VAST-AI-Research/TripoSplat.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2605.16355) — Converts one image into a variable-density 3D Gaussian asset rather than a polygon mesh.
 
 ### Multi-object scene generation and reconstruction
 
-- **[SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects)** · [paper](https://arxiv.org/abs/2511.16624) — Predicts object geometry, texture and layout from a scene image; code and weights use the SAM License.
-- **[MIDI-3D](https://github.com/VAST-AI-Research/MIDI-3D)** · [paper](https://arxiv.org/abs/2412.03558) — Generates multiple spatially related 3D instances together from one image.
-- **[Mira-Scene](https://github.com/VAST-AI-Research/Mira-Scene)** · [paper](https://arxiv.org/abs/2609.23796) · [project](https://sunyangtian.github.io/Mira-Scene-web/) — Builds an editable scene from one image using instance segmentation, depth, object meshes and scene assembly.
-- **[REST3D](https://github.com/ShirleyMaxx/REST3D)** · [paper](https://arxiv.org/abs/2605.30338) — Reconstructs physically stable scenes from one image for interactive physics inspection; requires a Gemini API key and is CC BY-NC 4.0.
-- **[Fysiverse-3D-Vision](https://github.com/Fysics-AI/Fysiverse-3D-Vision)** · [paper](https://arxiv.org/abs/2609.25741) — Assembles an editable indoor scene from one RGB image using object masks, generated assets and estimated transforms; third-party model terms vary.
-- **[GenIA](https://github.com/facebookresearch/GenIA)** · [paper](https://arxiv.org/abs/2610.12388) — Aligns a generative object prior to one image, a few views or monocular video; the project is CC BY-NC 4.0.
-- **[WonderWorld](https://github.com/KovenYu/WonderWorld)** · [paper](https://arxiv.org/abs/2406.09394) · [project](https://kovenyu.com/WonderWorld/) — Extends a starting image into connected scenes through user-directed camera movement and text prompts.
+- **[SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects) ![Star](https://img.shields.io/github/stars/facebookresearch/sam-3d-objects.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2511.16624) — Predicts object geometry, texture and layout from a scene image; code and weights use the SAM License.
+- **[MIDI-3D](https://github.com/VAST-AI-Research/MIDI-3D) ![Star](https://img.shields.io/github/stars/VAST-AI-Research/MIDI-3D.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2412.03558) — Generates multiple spatially related 3D instances together from one image.
+- **[Mira-Scene](https://github.com/VAST-AI-Research/Mira-Scene) ![Star](https://img.shields.io/github/stars/VAST-AI-Research/Mira-Scene.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2609.23796) · [project](https://sunyangtian.github.io/Mira-Scene-web/) — Builds an editable scene from one image using instance segmentation, depth, object meshes and scene assembly.
+- **[REST3D](https://github.com/ShirleyMaxx/REST3D) ![Star](https://img.shields.io/github/stars/ShirleyMaxx/REST3D.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2605.30338) — Reconstructs physically stable scenes from one image for interactive physics inspection; requires a Gemini API key and is CC BY-NC 4.0.
+- **[Fysiverse-3D-Vision](https://github.com/Fysics-AI/Fysiverse-3D-Vision) ![Star](https://img.shields.io/github/stars/Fysics-AI/Fysiverse-3D-Vision.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2609.25741) — Assembles an editable indoor scene from one RGB image using object masks, generated assets and estimated transforms; third-party model terms vary.
+- **[GenIA](https://github.com/facebookresearch/GenIA) ![Star](https://img.shields.io/github/stars/facebookresearch/GenIA.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2610.12388) — Aligns a generative object prior to one image, a few views or monocular video; the project is CC BY-NC 4.0.
+- **[WonderWorld](https://github.com/KovenYu/WonderWorld) ![Star](https://img.shields.io/github/stars/KovenYu/WonderWorld.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2406.09394) · [project](https://kovenyu.com/WonderWorld/) — Extends a starting image into connected scenes through user-directed camera movement and text prompts.
 
 ## 🧩 Visual Planning, Editing and Feedback
 
@@ -716,8 +716,8 @@ A single view does not uniquely reveal hidden geometry. These systems infer unse
 - **[ReLook](https://arxiv.org/abs/2510.11498)** — Trains a coding agent with screenshot rewards and actionable multimodal-critic feedback; the paper distinguishes training-time feedback from its self-editing inference procedure.
 - **[VisRefiner](https://arxiv.org/abs/2602.05998)** — Aligns target/rendered screenshot differences with corrective code and learns visual self-refinement.
 - **[VISTA](https://arxiv.org/abs/2605.26144)** — Benchmarks agents building multi-page Web and Android applications from visual design handoffs, combining component localization and behavioral execution.
-- **[WebGen-V Bench](https://arxiv.org/abs/2510.15306)** · [code](https://github.com/sony/web_gen_v_bench) — Section-level design instructions, multimodal visual assessment and targeted webpage refinement.
-- **[WebUIProof](https://arxiv.org/abs/2610.02617)** · [code](https://github.com/yunyuntsai/webuiproof-benchmark) — UI-agent execution harness that tests generated websites through interaction, assertions, DOM observations and visual states.
+- **[WebGen-V Bench](https://arxiv.org/abs/2510.15306)** · [code](https://github.com/sony/web_gen_v_bench) ![Star](https://img.shields.io/github/stars/sony/web_gen_v_bench.svg?style=social&label=Star) — Section-level design instructions, multimodal visual assessment and targeted webpage refinement.
+- **[WebUIProof](https://arxiv.org/abs/2610.02617)** · [code](https://github.com/yunyuntsai/webuiproof-benchmark) ![Star](https://img.shields.io/github/stars/yunyuntsai/webuiproof-benchmark.svg?style=social&label=Star) — UI-agent execution harness that tests generated websites through interaction, assertions, DOM observations and visual states.
 - **[MT-Web2Code](https://arxiv.org/abs/2608.03474)** — Multi-turn regional reconstruction and localized modification benchmark with preservation checks for unaffected content.
 - **[Pattern2Code](https://arxiv.org/abs/2608.03691)** — Tests whether visual evidence can override pattern-completion bias when recovering masked webpage style values.
 - **[Vision-Guided Iterative Refinement](https://arxiv.org/abs/2604.05839)** — Generates code, obtains visual critique, translates it into code-level advice and keeps the best candidate through iterative revision.
@@ -728,15 +728,15 @@ A single view does not uniquely reveal hidden geometry. These systems infer unse
 - **[WebGen-Bench](https://arxiv.org/abs/2505.03733)** — Multi-file interactive website benchmark evaluated through web navigation and execution.
 - **[Render Structure Uncertainty](https://neurips.cc/virtual/2026/poster/154842)** — Post-generation HTML repair that identifies uncertain DOM regions, renders local candidates and reranks repairs against a target screenshot.
 - **[VinciCoder](https://arxiv.org/abs/2511.00391)** — Coarse-to-fine visual reinforcement learning for multimodal code generation where textual metrics can disagree with visual equivalence.
-- **[VF-Coder](https://arxiv.org/abs/2604.19750)** · [code](https://github.com/leozhilin/VF_Coder) — Vision-feedback multi-agent GUI debugging system released with InteractGUI Bench and executable interaction checks.
+- **[VF-Coder](https://arxiv.org/abs/2604.19750)** · [code](https://github.com/leozhilin/VF_Coder) ![Star](https://img.shields.io/github/stars/leozhilin/VF_Coder.svg?style=social&label=Star) — Vision-feedback multi-agent GUI debugging system released with InteractGUI Bench and executable interaction checks.
 
 ### Visual editing and source grounding
 
-- **[Onlook](https://github.com/onlook-dev/onlook)** **OSS** — Visual React/Tailwind editor that selects rendered DOM elements and writes visual edits back to source code.
-- **[React Grab](https://github.com/aidenybai/react-grab)** **OSS** — Selects a visible React element and returns component-stack and source-location context to a coding agent.
-- **[stagewise](https://github.com/stagewise-io/stagewise)** **OSS** — Browser-connected coding environment that combines page inspection, console/debugger access and source edits.
-- **[ui2code](https://github.com/zoewys/ui2code)** **OSS** — Codex plugin for selecting DOM elements, describing changes, capturing screenshots and iterating with visual comparison.
-- **[Sketch-n-Sketch](https://github.com/ravichugh/sketch-n-sketch)** **OSS** — Bidirectional programming environment where direct-manipulation edits can update the generating source for SVG and HTML.
+- **[Onlook](https://github.com/onlook-dev/onlook) ![Star](https://img.shields.io/github/stars/onlook-dev/onlook.svg?style=social&label=Star)** — Visual React/Tailwind editor that selects rendered DOM elements and writes visual edits back to source code.
+- **[React Grab](https://github.com/aidenybai/react-grab) ![Star](https://img.shields.io/github/stars/aidenybai/react-grab.svg?style=social&label=Star)** — Selects a visible React element and returns component-stack and source-location context to a coding agent.
+- **[stagewise](https://github.com/stagewise-io/stagewise) ![Star](https://img.shields.io/github/stars/stagewise-io/stagewise.svg?style=social&label=Star)** — Browser-connected coding environment that combines page inspection, console/debugger access and source edits.
+- **[ui2code](https://github.com/zoewys/ui2code) ![Star](https://img.shields.io/github/stars/zoewys/ui2code.svg?style=social&label=Star)** — Codex plugin for selecting DOM elements, describing changes, capturing screenshots and iterating with visual comparison.
+- **[Sketch-n-Sketch](https://github.com/ravichugh/sketch-n-sketch) ![Star](https://img.shields.io/github/stars/ravichugh/sketch-n-sketch.svg?style=social&label=Star)** — Bidirectional programming environment where direct-manipulation edits can update the generating source for SVG and HTML.
 - **[Code Shaping](https://arxiv.org/abs/2502.03719)** — Research on direct visual manipulation and source-code changes for editable web artifacts.
 - **[Code2UML](https://arxiv.org/abs/2605.24453)** — Multi-agent planner/analyzer/diagram/corrector workflow that generates UML views from code and dependency evidence.
 - **[CodeLens](https://arxiv.org/abs/2307.14902)** — Visualizes code representations such as tokens, ASTs, data-flow graphs and control-flow graphs to support code understanding.
@@ -749,107 +749,107 @@ A single view does not uniquely reveal hidden geometry. These systems infer unse
 - **[Program Synthesis from Visual Specification](https://arxiv.org/abs/1806.00938)** — Synthesizes programs from user-drawn output specifications, optionally combined with an incomplete program.
 - **[Visual Sketching](https://damorim.github.io/publications/damorim-etal-icsenier2020.pdf)** — Explores image-sketch-to-code synthesis in programming education.
 - **[MaLiang-Harness](https://arxiv.org/abs/2609.34309)** — Revision-aware graphics generation around persistent executable programs, rendering and visual verification.
-- **[PaperBanana](https://arxiv.org/abs/2601.23265)** · [code](https://github.com/dwzhu-pku/PaperBanana) — Agentic pipeline for publication-ready methodology diagrams and statistical plots with retrieval, planning, rendering and self-critique.
+- **[PaperBanana](https://arxiv.org/abs/2601.23265)** · [code](https://github.com/dwzhu-pku/PaperBanana) ![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana.svg?style=social&label=Star) — Agentic pipeline for publication-ready methodology diagrams and statistical plots with retrieval, planning, rendering and self-critique.
 - **[Hierarchical SVG Tokenization](https://arxiv.org/abs/2604.05072)** — Executable geometric-segment tokenization for scalable SVG generation that preserves structural validity.
 - **[Symbolic Graphics Programming with LLMs](https://arxiv.org/abs/2509.05208)** — Reinforcement learning with verifiable and cross-modal rewards for SVG program synthesis.
-- **[Awesome-Code2Video](https://github.com/zsyverse/awesome-code2video)** — Cross-index of code-driven video and graphics systems, including image-to-renderable-code and diagram-generation benchmarks.
+- **[Awesome-Code2Video](https://github.com/zsyverse/awesome-code2video) ![Star](https://img.shields.io/github/stars/zsyverse/awesome-code2video.svg?style=social&label=Star)** — Cross-index of code-driven video and graphics systems, including image-to-renderable-code and diagram-generation benchmarks.
 
 ## 🗺️ Codebase Maps and Architecture Visualization
 
 These tools turn source code, dependency data or a system description into navigable visual structure. They are useful for planning and review even when they do not generate application code.
 
-- **[CodeGraph](https://github.com/longbowzz/CodeGraph)** **OSS** — AI-agent-driven single-file HTML flowcharts, sequence diagrams and explainers with links back to source.
-- **[SeeCode](https://github.com/Aryanutkarsh/seecode)** **OSS** — Generates animated, explorable architecture diagrams from JSON specs or repository scans; exports SVG/PNG/GIF/MP4.
-- **[sketchi](https://github.com/shpitdev/sketchi)** **OSS** — Excalidraw AI workflow that validates, lays out and renders typed diagrams such as flowcharts, architectures and wireframes.
-- **[oxdraw](https://github.com/RohanAdwankar/oxdraw)** **OSS** — Rust diagram-as-code tool with editable Mermaid-like documents and PNG/SVG export.
-- **[StructoFox](https://github.com/StructoFox/StructoFox)** **OSS** — Converts flowcharts into Nassi–Shneiderman structures and code in multiple languages, with image/PDF export.
-- **[Codesight](https://github.com/spirituslab/codesight)** **OSS** — Codebase visualization and navigation with a graph-oriented view of structure and relationships.
-- **[dep-tree](https://github.com/gabotechs/dep-tree)** **OSS** — Generates dependency trees for repositories and packages.
-- **[CodeCharta](https://github.com/MaibornWolff/codecharta)** **OSS** — 3D software-architecture visualization using metrics such as size, complexity and hotspots.
-- **[GraphMyCode](https://github.com/franciscovaleromartin/graphmycode)** **OSS** — Produces graph representations of code structure for exploration.
-- **[CodeVerse](https://github.com/tedddby/CodeVerse)** **OSS** — Visualizes repositories as an interactive code landscape.
-- **[CodeLandscapeViewer](https://github.com/glenwrhodes/CodeLandscapeViewer)** **OSS** — Interactive visual code-landscape viewer for exploring large source trees.
-- **[codeGRAPH](https://github.com/kawish918/codeGRAPH)** **OSS** — Graph-based code-relationship visualization.
-- **[CodeMap](https://github.com/polprog-tech/CodeMap)** **OSS** — Generates visual maps of project structure and dependencies.
-- **[ProjectMind](https://github.com/Plaintext-Gmbh/projectmind)** **OSS** — Creates project knowledge maps to help developers navigate unfamiliar codebases.
+- **[CodeGraph](https://github.com/longbowzz/CodeGraph) ![Star](https://img.shields.io/github/stars/longbowzz/CodeGraph.svg?style=social&label=Star)** — AI-agent-driven single-file HTML flowcharts, sequence diagrams and explainers with links back to source.
+- **[SeeCode](https://github.com/Aryanutkarsh/seecode) ![Star](https://img.shields.io/github/stars/Aryanutkarsh/seecode.svg?style=social&label=Star)** — Generates animated, explorable architecture diagrams from JSON specs or repository scans; exports SVG/PNG/GIF/MP4.
+- **[sketchi](https://github.com/shpitdev/sketchi) ![Star](https://img.shields.io/github/stars/shpitdev/sketchi.svg?style=social&label=Star)** — Excalidraw AI workflow that validates, lays out and renders typed diagrams such as flowcharts, architectures and wireframes.
+- **[oxdraw](https://github.com/RohanAdwankar/oxdraw) ![Star](https://img.shields.io/github/stars/RohanAdwankar/oxdraw.svg?style=social&label=Star)** — Rust diagram-as-code tool with editable Mermaid-like documents and PNG/SVG export.
+- **[StructoFox](https://github.com/StructoFox/StructoFox) ![Star](https://img.shields.io/github/stars/StructoFox/StructoFox.svg?style=social&label=Star)** — Converts flowcharts into Nassi–Shneiderman structures and code in multiple languages, with image/PDF export.
+- **[Codesight](https://github.com/spirituslab/codesight) ![Star](https://img.shields.io/github/stars/spirituslab/codesight.svg?style=social&label=Star)** — Codebase visualization and navigation with a graph-oriented view of structure and relationships.
+- **[dep-tree](https://github.com/gabotechs/dep-tree) ![Star](https://img.shields.io/github/stars/gabotechs/dep-tree.svg?style=social&label=Star)** — Generates dependency trees for repositories and packages.
+- **[CodeCharta](https://github.com/MaibornWolff/codecharta) ![Star](https://img.shields.io/github/stars/MaibornWolff/codecharta.svg?style=social&label=Star)** — 3D software-architecture visualization using metrics such as size, complexity and hotspots.
+- **[GraphMyCode](https://github.com/franciscovaleromartin/graphmycode) ![Star](https://img.shields.io/github/stars/franciscovaleromartin/graphmycode.svg?style=social&label=Star)** — Produces graph representations of code structure for exploration.
+- **[CodeVerse](https://github.com/tedddby/CodeVerse) ![Star](https://img.shields.io/github/stars/tedddby/CodeVerse.svg?style=social&label=Star)** — Visualizes repositories as an interactive code landscape.
+- **[CodeLandscapeViewer](https://github.com/glenwrhodes/CodeLandscapeViewer) ![Star](https://img.shields.io/github/stars/glenwrhodes/CodeLandscapeViewer.svg?style=social&label=Star)** — Interactive visual code-landscape viewer for exploring large source trees.
+- **[codeGRAPH](https://github.com/kawish918/codeGRAPH) ![Star](https://img.shields.io/github/stars/kawish918/codeGRAPH.svg?style=social&label=Star)** — Graph-based code-relationship visualization.
+- **[CodeMap](https://github.com/polprog-tech/CodeMap) ![Star](https://img.shields.io/github/stars/polprog-tech/CodeMap.svg?style=social&label=Star)** — Generates visual maps of project structure and dependencies.
+- **[ProjectMind](https://github.com/Plaintext-Gmbh/projectmind) ![Star](https://img.shields.io/github/stars/Plaintext-Gmbh/projectmind.svg?style=social&label=Star)** — Creates project knowledge maps to help developers navigate unfamiliar codebases.
 - **[RepoVerse](https://repoverse.online/)** — Hosted repository visualizer for browsing a GitHub project as an interactive graph.
-- **[CodeLattice](https://github.com/aiulms/codelattice)** **OSS** — Rust code-graph analysis tool with a visual workspace and MCP integration for coding assistants.
-- **[Astra Code Map](https://github.com/SourceAstra/astra-code-map)** **OSS** — SCIP/Tree-sitter-powered semantic code map and code-graph MCP server with a web dashboard.
-- **[ArchViber](https://github.com/URaux/ArchViber)** **OSS** — Visual architecture editor with a canvas agent and build agent that generate code from architecture changes.
-- **[archify](https://github.com/tt-a1i/archify)** **OSS** — Agent skill that turns a codebase, system description or plan into interactive architecture and workflow diagrams.
-- **[drawio-skill](https://github.com/agents365-ai/drawio-skill)** **OSS** — Agent skill that converts code, infrastructure and API specifications into editable draw.io diagrams with incremental sync.
-- **[SeeFlow](https://github.com/tuongaz/seeflow)** **OSS** — Codebase and workflow visualization project for exploring system structure through generated diagrams.
-- **[CodeBoarding](https://github.com/brianluby/codeboarding)** **OSS** — Generates navigable architecture diagrams and component documentation from a codebase.
-- **[arch-viewer](https://github.com/axumquant/arch-viewer)** **OSS** — Repository architecture viewer for inspecting relationships between modules and services.
-- **[CodeAtlas](https://github.com/Time-Open-Source-Foundation/CodeAtlas)** **OSS** — Local codebase visualization and exploration workflow that can use Ollama-backed analysis.
-- **[Gource](https://github.com/acaudwell/gource)** **OSS** — Version-control history visualizer that renders repository activity as an animated tree.
-- **[Sourcetrail](https://github.com/CoatiSoftware/Sourcetrail)** **OSS** — Interactive source-code graph and symbol-navigation tool; the repository is archived but remains a useful reference implementation.
-- **[CodeSee Maps](https://github.com/Codesee-io/docs-maps)** — Hosted codebase maps and dependency views for navigating software structure; this documentation repository is archived, so verify the current service before adoption.
-- **[Arc](https://github.com/hudsonkit/arc)** **OSS** — Typed architecture diagrams with validation, layout, structural diffs, rendering, an editor and an MCP server.
-- **[Diago](https://github.com/amirtaherkhani/diago)** **OSS** — Evidence-grounded architecture diagrams for Codex and Claude Code with deterministic renderers and standalone HTML.
-- **[RepoMap](https://github.com/samkitk/repomap)** **OSS** — Claude Code skill that turns a repository into a four-lane interactive HTML architecture map with provenance labels.
-- **[project-map](https://github.com/perweum/project-map)** **OSS** — Interactive repository architecture map linking scripts, services, agents, people and outputs to source files.
-- **[CodeFlow](https://github.com/braedonsaunders/codeflow)** **OSS** — Interactive architecture map with dependency graphs, blast radius, ownership and security scans.
-- **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext)** **OSS** — MCP server that turns source code into a queryable graph of functions, classes, calls and imports.
-- **[GitDiagram](https://github.com/CALEBKASENDA/Gitdiagram)** **OSS** — Generates interactive architecture diagrams for GitHub repositories with Mermaid export and clickable code links.
-- **[Helix](https://github.com/mightbeanshuu/helix)** **OSS** — Interactive repository map covering architecture, dependencies, hotspots, contributors, evolution and AI tours.
-- **[Code Compass](https://github.com/Gracy769/code_compass)** **OSS** — AST/Tree-sitter analysis engine that emits self-contained HTML, SVG/Mermaid architecture maps and call graphs.
-- **[Codebase Visualizer](https://github.com/1avishek/codebase-visualizer)** **OSS** — Local-first skill for evidence-backed HTML, Mermaid and JSON maps across application and infrastructure code.
-- **[architecture-from-codebase](https://github.com/super-wisdom/architecture-from-codebase)** **OSS** — Claude Code/Cowork skill that generates offline HTML with annotated SVG, sequence, ER and flow diagrams.
-- **[repo-cartographer](https://github.com/builditwithgk/repo-cartographer)** **OSS** — MCP, CLI and GitHub Action for deterministic repository facts, Mermaid/Graphviz diagrams and architecture rules.
-- **[Code System Graph](https://github.com/dertin/code-system-graph)** **OSS** — Local cross-repository code intelligence graph covering APIs, events, schemas, packages, databases and ownership.
-- **[arch-diagram](https://github.com/noam812/arch-diagram)** **OSS** — Interactive architecture diagram with drill-down to functions and workflow traces.
-- **[repo-architecture-skill](https://github.com/JatinBhargava/repo-architecture-skill)** **OSS** — Agent skill that produces a one-file interactive system design page with source-linked flows, endpoints and tables.
-- **[floorplan](https://github.com/haydenschmitty/floorplan)** **OSS** — Claude/Codex workflow for interactive codebase maps across parts, files, endpoints, screens and requests.
-- **[codebase-architect](https://github.com/schmalaa/codebase-architect)** **OSS** — AI-explained draggable node-graph architecture pages from repositories.
+- **[CodeLattice](https://github.com/aiulms/codelattice) ![Star](https://img.shields.io/github/stars/aiulms/codelattice.svg?style=social&label=Star)** — Rust code-graph analysis tool with a visual workspace and MCP integration for coding assistants.
+- **[Astra Code Map](https://github.com/SourceAstra/astra-code-map) ![Star](https://img.shields.io/github/stars/SourceAstra/astra-code-map.svg?style=social&label=Star)** — SCIP/Tree-sitter-powered semantic code map and code-graph MCP server with a web dashboard.
+- **[ArchViber](https://github.com/URaux/ArchViber) ![Star](https://img.shields.io/github/stars/URaux/ArchViber.svg?style=social&label=Star)** — Visual architecture editor with a canvas agent and build agent that generate code from architecture changes.
+- **[archify](https://github.com/tt-a1i/archify) ![Star](https://img.shields.io/github/stars/tt-a1i/archify.svg?style=social&label=Star)** — Agent skill that turns a codebase, system description or plan into interactive architecture and workflow diagrams.
+- **[drawio-skill](https://github.com/agents365-ai/drawio-skill) ![Star](https://img.shields.io/github/stars/agents365-ai/drawio-skill.svg?style=social&label=Star)** — Agent skill that converts code, infrastructure and API specifications into editable draw.io diagrams with incremental sync.
+- **[SeeFlow](https://github.com/tuongaz/seeflow) ![Star](https://img.shields.io/github/stars/tuongaz/seeflow.svg?style=social&label=Star)** — Codebase and workflow visualization project for exploring system structure through generated diagrams.
+- **[CodeBoarding](https://github.com/brianluby/codeboarding) ![Star](https://img.shields.io/github/stars/brianluby/codeboarding.svg?style=social&label=Star)** — Generates navigable architecture diagrams and component documentation from a codebase.
+- **[arch-viewer](https://github.com/axumquant/arch-viewer) ![Star](https://img.shields.io/github/stars/axumquant/arch-viewer.svg?style=social&label=Star)** — Repository architecture viewer for inspecting relationships between modules and services.
+- **[CodeAtlas](https://github.com/Time-Open-Source-Foundation/CodeAtlas) ![Star](https://img.shields.io/github/stars/Time-Open-Source-Foundation/CodeAtlas.svg?style=social&label=Star)** — Local codebase visualization and exploration workflow that can use Ollama-backed analysis.
+- **[Gource](https://github.com/acaudwell/gource) ![Star](https://img.shields.io/github/stars/acaudwell/gource.svg?style=social&label=Star)** — Version-control history visualizer that renders repository activity as an animated tree.
+- **[Sourcetrail](https://github.com/CoatiSoftware/Sourcetrail) ![Star](https://img.shields.io/github/stars/CoatiSoftware/Sourcetrail.svg?style=social&label=Star)** — Interactive source-code graph and symbol-navigation tool; the repository is archived but remains a useful reference implementation.
+- **[CodeSee Maps](https://github.com/Codesee-io/docs-maps) ![Star](https://img.shields.io/github/stars/Codesee-io/docs-maps.svg?style=social&label=Star)** — Hosted codebase maps and dependency views for navigating software structure; this documentation repository is archived, so verify the current service before adoption.
+- **[Arc](https://github.com/hudsonkit/arc) ![Star](https://img.shields.io/github/stars/hudsonkit/arc.svg?style=social&label=Star)** — Typed architecture diagrams with validation, layout, structural diffs, rendering, an editor and an MCP server.
+- **[Diago](https://github.com/amirtaherkhani/diago) ![Star](https://img.shields.io/github/stars/amirtaherkhani/diago.svg?style=social&label=Star)** — Evidence-grounded architecture diagrams for Codex and Claude Code with deterministic renderers and standalone HTML.
+- **[RepoMap](https://github.com/samkitk/repomap) ![Star](https://img.shields.io/github/stars/samkitk/repomap.svg?style=social&label=Star)** — Claude Code skill that turns a repository into a four-lane interactive HTML architecture map with provenance labels.
+- **[project-map](https://github.com/perweum/project-map) ![Star](https://img.shields.io/github/stars/perweum/project-map.svg?style=social&label=Star)** — Interactive repository architecture map linking scripts, services, agents, people and outputs to source files.
+- **[CodeFlow](https://github.com/braedonsaunders/codeflow) ![Star](https://img.shields.io/github/stars/braedonsaunders/codeflow.svg?style=social&label=Star)** — Interactive architecture map with dependency graphs, blast radius, ownership and security scans.
+- **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) ![Star](https://img.shields.io/github/stars/CodeGraphContext/CodeGraphContext.svg?style=social&label=Star)** — MCP server that turns source code into a queryable graph of functions, classes, calls and imports.
+- **[GitDiagram](https://github.com/CALEBKASENDA/Gitdiagram) ![Star](https://img.shields.io/github/stars/CALEBKASENDA/Gitdiagram.svg?style=social&label=Star)** — Generates interactive architecture diagrams for GitHub repositories with Mermaid export and clickable code links.
+- **[Helix](https://github.com/mightbeanshuu/helix) ![Star](https://img.shields.io/github/stars/mightbeanshuu/helix.svg?style=social&label=Star)** — Interactive repository map covering architecture, dependencies, hotspots, contributors, evolution and AI tours.
+- **[Code Compass](https://github.com/Gracy769/code_compass) ![Star](https://img.shields.io/github/stars/Gracy769/code_compass.svg?style=social&label=Star)** — AST/Tree-sitter analysis engine that emits self-contained HTML, SVG/Mermaid architecture maps and call graphs.
+- **[Codebase Visualizer](https://github.com/1avishek/codebase-visualizer) ![Star](https://img.shields.io/github/stars/1avishek/codebase-visualizer.svg?style=social&label=Star)** — Local-first skill for evidence-backed HTML, Mermaid and JSON maps across application and infrastructure code.
+- **[architecture-from-codebase](https://github.com/super-wisdom/architecture-from-codebase) ![Star](https://img.shields.io/github/stars/super-wisdom/architecture-from-codebase.svg?style=social&label=Star)** — Claude Code/Cowork skill that generates offline HTML with annotated SVG, sequence, ER and flow diagrams.
+- **[repo-cartographer](https://github.com/builditwithgk/repo-cartographer) ![Star](https://img.shields.io/github/stars/builditwithgk/repo-cartographer.svg?style=social&label=Star)** — MCP, CLI and GitHub Action for deterministic repository facts, Mermaid/Graphviz diagrams and architecture rules.
+- **[Code System Graph](https://github.com/dertin/code-system-graph) ![Star](https://img.shields.io/github/stars/dertin/code-system-graph.svg?style=social&label=Star)** — Local cross-repository code intelligence graph covering APIs, events, schemas, packages, databases and ownership.
+- **[arch-diagram](https://github.com/noam812/arch-diagram) ![Star](https://img.shields.io/github/stars/noam812/arch-diagram.svg?style=social&label=Star)** — Interactive architecture diagram with drill-down to functions and workflow traces.
+- **[repo-architecture-skill](https://github.com/JatinBhargava/repo-architecture-skill) ![Star](https://img.shields.io/github/stars/JatinBhargava/repo-architecture-skill.svg?style=social&label=Star)** — Agent skill that produces a one-file interactive system design page with source-linked flows, endpoints and tables.
+- **[floorplan](https://github.com/haydenschmitty/floorplan) ![Star](https://img.shields.io/github/stars/haydenschmitty/floorplan.svg?style=social&label=Star)** — Claude/Codex workflow for interactive codebase maps across parts, files, endpoints, screens and requests.
+- **[codebase-architect](https://github.com/schmalaa/codebase-architect) ![Star](https://img.shields.io/github/stars/schmalaa/codebase-architect.svg?style=social&label=Star)** — AI-explained draggable node-graph architecture pages from repositories.
 - **[CodeScene](https://codescene.com/)** — Commercial behavioral-code analysis platform with visual views of hotspots, dependencies and knowledge distribution.
 
 ## 🧰 Open-Source Tools and Agent Skills
 
 ### Screenshot/design-to-code implementations
 
-- **[screenshot-to-code](https://github.com/abi/screenshot-to-code)** **OSS** — Converts screenshots, mockups, Figma designs and recordings into HTML/Tailwind/React/Vue and supports browser preview.
-- **[shot2code](https://github.com/ArasaniRohithReddy/shot2code)** **OSS** — Local-first desktop app that accepts screenshots, recordings, public sites, Figma frames and repositories, then opens an editable project.
-- **[s2c](https://github.com/7shep/screenshot-to-code)** **OSS** — CLI implementation with analysis, component generation and visual-refinement passes.
-- **[PixKoda/sketch-to-code](https://github.com/PixKoda/sketch-to-code)** **OSS** — Local-browser screenshot, sketch, Figma and recording to HTML/React/Vue workflow.
-- **[Frameflow AI](https://github.com/Aaravkhanal/Frameflow-ai)** **OSS** — Screenshot-to-code prototype with a visual generation workflow.
-- **[Image-to-code](https://github.com/lenixeduardo/Image-to-code)** **OSS** — Agent skill for turning image references into frontend source.
-- **[AfterPrompt](https://github.com/YTdou/AfterPrompt)** **OSS** — Visual editor for iterating on AI-generated HTML/SVG artifacts.
-- **[magebase/image-to-code-skill](https://github.com/magebase/image-to-code-skill)** **OSS** — Image-to-code skill packaging for coding agents.
-- **[OneWave screenshot-to-code skill](https://github.com/OneWave-AI/claude-skills/tree/main/screenshot-to-code)** **OSS** — Claude skill for screenshot-based frontend generation.
-- **[draw-ui](https://github.com/oil-oil/draw-ui)** **OSS** — Codex/Claude skill that creates UI mockups from screenshots and reconstructs them as webpages.
-- **[ScreenCoder implementation](https://github.com/leigest519/ScreenCoder)** **OSS** — Screenshot-to-editable-HTML/CSS system with the ScreenBench dataset.
-- **[OpenKombai](https://github.com/gojodennis/OpenKombai)** **OSS** — Local screenshot/design-to-React and Tailwind workflow using Ollama-backed vision models.
-- **[ai-app-cloner](https://github.com/Birkenpapier/ai-app-cloner)** **OSS** — Screenshot-folder-to-Expo/React Native app workflow with navigation, design-system extraction and render-diff checks.
-- **[Specra plugin](https://github.com/specra-tech/plugin)** **OSS** — Design-handoff plugin for UI implementation and refinement with local screenshot evaluation and source mapping.
-- **[VibeAnnotator](https://github.com/IrMaho/vibe-annotator)** **OSS** — Screenshot annotation studio that exports labeled regions and spatial prompts for coding agents.
-- **[Design Mode](https://github.com/SandeepBaskaran/design-mode)** **OSS** — Browser extension that records visual DOM edits and sends source-mapped context to a coding agent.
-- **[Buildev](https://github.com/bryfar/Buildev)** **OSS** — AI-native visual design-to-code workspace with a canvas, IDE, bidirectional code sync and framework exports.
-- **[Open Design](https://github.com/RenderCoder/open-design-canvas)** **OSS** — Local-first design canvas for agent-authored artifacts, rendering and visual self-critique.
+- **[screenshot-to-code](https://github.com/abi/screenshot-to-code) ![Star](https://img.shields.io/github/stars/abi/screenshot-to-code.svg?style=social&label=Star)** — Converts screenshots, mockups, Figma designs and recordings into HTML/Tailwind/React/Vue and supports browser preview.
+- **[shot2code](https://github.com/ArasaniRohithReddy/shot2code) ![Star](https://img.shields.io/github/stars/ArasaniRohithReddy/shot2code.svg?style=social&label=Star)** — Local-first desktop app that accepts screenshots, recordings, public sites, Figma frames and repositories, then opens an editable project.
+- **[s2c](https://github.com/7shep/screenshot-to-code) ![Star](https://img.shields.io/github/stars/7shep/screenshot-to-code.svg?style=social&label=Star)** — CLI implementation with analysis, component generation and visual-refinement passes.
+- **[PixKoda/sketch-to-code](https://github.com/PixKoda/sketch-to-code) ![Star](https://img.shields.io/github/stars/PixKoda/sketch-to-code.svg?style=social&label=Star)** — Local-browser screenshot, sketch, Figma and recording to HTML/React/Vue workflow.
+- **[Frameflow AI](https://github.com/Aaravkhanal/Frameflow-ai) ![Star](https://img.shields.io/github/stars/Aaravkhanal/Frameflow-ai.svg?style=social&label=Star)** — Screenshot-to-code prototype with a visual generation workflow.
+- **[Image-to-code](https://github.com/lenixeduardo/Image-to-code) ![Star](https://img.shields.io/github/stars/lenixeduardo/Image-to-code.svg?style=social&label=Star)** — Agent skill for turning image references into frontend source.
+- **[AfterPrompt](https://github.com/YTdou/AfterPrompt) ![Star](https://img.shields.io/github/stars/YTdou/AfterPrompt.svg?style=social&label=Star)** — Visual editor for iterating on AI-generated HTML/SVG artifacts.
+- **[magebase/image-to-code-skill](https://github.com/magebase/image-to-code-skill) ![Star](https://img.shields.io/github/stars/magebase/image-to-code-skill.svg?style=social&label=Star)** — Image-to-code skill packaging for coding agents.
+- **[OneWave screenshot-to-code skill](https://github.com/OneWave-AI/claude-skills/tree/main/screenshot-to-code) ![Star](https://img.shields.io/github/stars/OneWave-AI/claude-skills.svg?style=social&label=Star)** — Claude skill for screenshot-based frontend generation.
+- **[draw-ui](https://github.com/oil-oil/draw-ui) ![Star](https://img.shields.io/github/stars/oil-oil/draw-ui.svg?style=social&label=Star)** — Codex/Claude skill that creates UI mockups from screenshots and reconstructs them as webpages.
+- **[ScreenCoder implementation](https://github.com/leigest519/ScreenCoder) ![Star](https://img.shields.io/github/stars/leigest519/ScreenCoder.svg?style=social&label=Star)** — Screenshot-to-editable-HTML/CSS system with the ScreenBench dataset.
+- **[OpenKombai](https://github.com/gojodennis/OpenKombai) ![Star](https://img.shields.io/github/stars/gojodennis/OpenKombai.svg?style=social&label=Star)** — Local screenshot/design-to-React and Tailwind workflow using Ollama-backed vision models.
+- **[ai-app-cloner](https://github.com/Birkenpapier/ai-app-cloner) ![Star](https://img.shields.io/github/stars/Birkenpapier/ai-app-cloner.svg?style=social&label=Star)** — Screenshot-folder-to-Expo/React Native app workflow with navigation, design-system extraction and render-diff checks.
+- **[Specra plugin](https://github.com/specra-tech/plugin) ![Star](https://img.shields.io/github/stars/specra-tech/plugin.svg?style=social&label=Star)** — Design-handoff plugin for UI implementation and refinement with local screenshot evaluation and source mapping.
+- **[VibeAnnotator](https://github.com/IrMaho/vibe-annotator) ![Star](https://img.shields.io/github/stars/IrMaho/vibe-annotator.svg?style=social&label=Star)** — Screenshot annotation studio that exports labeled regions and spatial prompts for coding agents.
+- **[Design Mode](https://github.com/SandeepBaskaran/design-mode) ![Star](https://img.shields.io/github/stars/SandeepBaskaran/design-mode.svg?style=social&label=Star)** — Browser extension that records visual DOM edits and sends source-mapped context to a coding agent.
+- **[Buildev](https://github.com/bryfar/Buildev) ![Star](https://img.shields.io/github/stars/bryfar/Buildev.svg?style=social&label=Star)** — AI-native visual design-to-code workspace with a canvas, IDE, bidirectional code sync and framework exports.
+- **[Open Design](https://github.com/RenderCoder/open-design-canvas) ![Star](https://img.shields.io/github/stars/RenderCoder/open-design-canvas.svg?style=social&label=Star)** — Local-first design canvas for agent-authored artifacts, rendering and visual self-critique.
 
 ### Render, inspect and visual feedback infrastructure
 
-- **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** **OSS** — Browser interaction, accessibility snapshots and screenshots for agent workflows.
-- **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp)** **OSS** — Live Chrome screenshots, console/network/performance evidence and debugging actions.
-- **[AgentVision](https://github.com/amitpatole/agent-vision)** **OSS** — Render → see → report → fix → re-render → diff loop for coding agents.
-- **[visualise](https://github.com/bentossell/visualise)** **OSS** — Agent skill for rendering inline SVG diagrams, HTML widgets, charts and explainers.
-- **[diagram-design-skill](https://github.com/luffy666code/diagram-design-skill)** **OSS** — Agent skill that writes self-contained accessible HTML/SVG diagrams with optional validation.
-- **[flow-diagram-skill](https://github.com/yokingma/flow-diagram-skill)** **OSS** — Reusable agent skill for editable static or animated system/process diagrams with export.
-- **[OpenGenerativeUI](https://github.com/choyunsung/OpenGenerativeUI)** **OSS** — Live sandboxed visual outputs for agents using CopilotKit and LangGraph.
-- **[AIPris/code-to-diagram](https://github.com/AIPris/code-to-diagram)** **OSS** — Converts code or Mermaid descriptions into editable draw.io diagrams and PNG output.
-- **[swark](https://github.com/swark-io/swark)** **OSS** — VS Code extension that uses an LLM to generate architecture diagrams from a codebase.
-- **[Builder visual-plan skill](https://github.com/BuilderIO/skills/tree/main/skills/visual-plan)** **OSS** — Agent skill for producing a visual plan before implementation, keeping architecture decisions inspectable.
-- **[Design Diagrams](https://github.com/FlyAIBox/design-diagrams)** **OSS** — Evidence-grounded agent skill that emits editable SVG plus high-resolution PNG diagrams from code, documents or screenshots.
-- **[herdr-diagrams](https://github.com/jellespijker/herdr-diagrams)** **OSS** — Agent diagram viewer that renders Mermaid, PlantUML, Structurizr, D2 and Graphviz beside the coding session.
-- **[AgentDraw](https://github.com/agentdraw/agentdraw)** **OSS** — Local-first editable whiteboard that converts agent-authored SVG or Mermaid into themed boards and exports.
-- **[cc-blender-skill](https://github.com/RobLe3/cc-blender-skill)** **OSS** — Portable coding-agent skills for Blender modeling, materials, lighting, cameras, rendering and export.
-- **[Echarts-AI-Skill](https://github.com/davaded/Echarts-AI-Skill)** **OSS** — Deterministic chart recommendation and ECharts HTML/SVG export workflow for agents.
-- **[mcp-visual-chart](https://github.com/standby/mcp-visual-chart)** **OSS** — MCP server that renders Chart.js charts to PNG or SVG without a browser.
-- **[Shotback](https://github.com/DCCA/shotback)** **OSS** — Screenshot review and annotation extension that packages structured visual feedback for coding agents.
-- **[screenshot-feedback-hook-mcp](https://github.com/lkh081231/screenshot-feedback-hook-mcp)** **OSS** — MCP server and Claude Code hook for screenshot-based visual feedback.
-- **[visual-annotator](https://github.com/wernerstrauch/visual-annotator)** **OSS** — Chrome extension for annotating pages, capturing screenshots and copying structured feedback for agents.
-- **[visual-inspector-mcp](https://github.com/MatinMHF/visual-inspector-mcp)** **OSS** — Persistent headless Chromium MCP server for navigation, interaction, screenshots and console inspection.
-- **[agent-browser](https://github.com/MoritzV42/agent-browser)** **OSS** — Browser-control bridge for coding agents that need real Chrome interaction and visual evidence.
+- **[Playwright MCP](https://github.com/microsoft/playwright-mcp) ![Star](https://img.shields.io/github/stars/microsoft/playwright-mcp.svg?style=social&label=Star)** — Browser interaction, accessibility snapshots and screenshots for agent workflows.
+- **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) ![Star](https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp.svg?style=social&label=Star)** — Live Chrome screenshots, console/network/performance evidence and debugging actions.
+- **[AgentVision](https://github.com/amitpatole/agent-vision) ![Star](https://img.shields.io/github/stars/amitpatole/agent-vision.svg?style=social&label=Star)** — Render → see → report → fix → re-render → diff loop for coding agents.
+- **[visualise](https://github.com/bentossell/visualise) ![Star](https://img.shields.io/github/stars/bentossell/visualise.svg?style=social&label=Star)** — Agent skill for rendering inline SVG diagrams, HTML widgets, charts and explainers.
+- **[diagram-design-skill](https://github.com/luffy666code/diagram-design-skill) ![Star](https://img.shields.io/github/stars/luffy666code/diagram-design-skill.svg?style=social&label=Star)** — Agent skill that writes self-contained accessible HTML/SVG diagrams with optional validation.
+- **[flow-diagram-skill](https://github.com/yokingma/flow-diagram-skill) ![Star](https://img.shields.io/github/stars/yokingma/flow-diagram-skill.svg?style=social&label=Star)** — Reusable agent skill for editable static or animated system/process diagrams with export.
+- **[OpenGenerativeUI](https://github.com/choyunsung/OpenGenerativeUI) ![Star](https://img.shields.io/github/stars/choyunsung/OpenGenerativeUI.svg?style=social&label=Star)** — Live sandboxed visual outputs for agents using CopilotKit and LangGraph.
+- **[AIPris/code-to-diagram](https://github.com/AIPris/code-to-diagram) ![Star](https://img.shields.io/github/stars/AIPris/code-to-diagram.svg?style=social&label=Star)** — Converts code or Mermaid descriptions into editable draw.io diagrams and PNG output.
+- **[swark](https://github.com/swark-io/swark) ![Star](https://img.shields.io/github/stars/swark-io/swark.svg?style=social&label=Star)** — VS Code extension that uses an LLM to generate architecture diagrams from a codebase.
+- **[Builder visual-plan skill](https://github.com/BuilderIO/skills/tree/main/skills/visual-plan) ![Star](https://img.shields.io/github/stars/BuilderIO/skills.svg?style=social&label=Star)** — Agent skill for producing a visual plan before implementation, keeping architecture decisions inspectable.
+- **[Design Diagrams](https://github.com/FlyAIBox/design-diagrams) ![Star](https://img.shields.io/github/stars/FlyAIBox/design-diagrams.svg?style=social&label=Star)** — Evidence-grounded agent skill that emits editable SVG plus high-resolution PNG diagrams from code, documents or screenshots.
+- **[herdr-diagrams](https://github.com/jellespijker/herdr-diagrams) ![Star](https://img.shields.io/github/stars/jellespijker/herdr-diagrams.svg?style=social&label=Star)** — Agent diagram viewer that renders Mermaid, PlantUML, Structurizr, D2 and Graphviz beside the coding session.
+- **[AgentDraw](https://github.com/agentdraw/agentdraw) ![Star](https://img.shields.io/github/stars/agentdraw/agentdraw.svg?style=social&label=Star)** — Local-first editable whiteboard that converts agent-authored SVG or Mermaid into themed boards and exports.
+- **[cc-blender-skill](https://github.com/RobLe3/cc-blender-skill) ![Star](https://img.shields.io/github/stars/RobLe3/cc-blender-skill.svg?style=social&label=Star)** — Portable coding-agent skills for Blender modeling, materials, lighting, cameras, rendering and export.
+- **[Echarts-AI-Skill](https://github.com/davaded/Echarts-AI-Skill) ![Star](https://img.shields.io/github/stars/davaded/Echarts-AI-Skill.svg?style=social&label=Star)** — Deterministic chart recommendation and ECharts HTML/SVG export workflow for agents.
+- **[mcp-visual-chart](https://github.com/standby/mcp-visual-chart) ![Star](https://img.shields.io/github/stars/standby/mcp-visual-chart.svg?style=social&label=Star)** — MCP server that renders Chart.js charts to PNG or SVG without a browser.
+- **[Shotback](https://github.com/DCCA/shotback) ![Star](https://img.shields.io/github/stars/DCCA/shotback.svg?style=social&label=Star)** — Screenshot review and annotation extension that packages structured visual feedback for coding agents.
+- **[screenshot-feedback-hook-mcp](https://github.com/lkh081231/screenshot-feedback-hook-mcp) ![Star](https://img.shields.io/github/stars/lkh081231/screenshot-feedback-hook-mcp.svg?style=social&label=Star)** — MCP server and Claude Code hook for screenshot-based visual feedback.
+- **[visual-annotator](https://github.com/wernerstrauch/visual-annotator) ![Star](https://img.shields.io/github/stars/wernerstrauch/visual-annotator.svg?style=social&label=Star)** — Chrome extension for annotating pages, capturing screenshots and copying structured feedback for agents.
+- **[visual-inspector-mcp](https://github.com/MatinMHF/visual-inspector-mcp) ![Star](https://img.shields.io/github/stars/MatinMHF/visual-inspector-mcp.svg?style=social&label=Star)** — Persistent headless Chromium MCP server for navigation, interaction, screenshots and console inspection.
+- **[agent-browser](https://github.com/MoritzV42/agent-browser) ![Star](https://img.shields.io/github/stars/MoritzV42/agent-browser.svg?style=social&label=Star)** — Browser-control bridge for coding agents that need real Chrome interaction and visual evidence.
 
 ## 📏 Benchmarks, Datasets and Evaluation
 
@@ -861,18 +861,18 @@ These tools turn source code, dependency data or a system description into navig
 - **[vTikZ](https://arxiv.org/abs/2505.04670)** — Benchmark for visual understanding and program generation in TikZ.
 - **[VisCodeBench](https://arxiv.org/abs/2611.02353)** — Text-to-visualization coding benchmark with executable rendering as part of evaluation.
 - **[VectorGym](https://arxiv.org/abs/2603.29852)** · [dataset](https://huggingface.co/datasets/ServiceNow/VectorGym) — Expert-authored benchmark for Sketch2SVG, SVG editing, Text2SVG and SVG captioning.
-- **[InteractGUI Bench](https://github.com/leozhilin/VF_Coder)** — 984 desktop GUI tasks pairing screenshots with instructions and executable interaction and visual assertions.
+- **[InteractGUI Bench](https://github.com/leozhilin/VF_Coder) ![Star](https://img.shields.io/github/stars/leozhilin/VF_Coder.svg?style=social&label=Star)** — 984 desktop GUI tasks pairing screenshots with instructions and executable interaction and visual assertions.
 - **[3DCodeBench](https://arxiv.org/abs/2606.01057)** — Benchmark and agent arena for procedural 3D generation through executable code.
 - **[LEGO-Anything](https://arxiv.org/abs/2609.36380)** — Image-to-code Blender scene reconstruction with iterative execution, rendering and visual inspection.
 - **[Code4Scene](https://arxiv.org/abs/2609.36777)** — Benchmark for coding agents that construct and edit Unreal Engine scenes with executable 3D artifacts.
 - **[Frontier3DBench](https://arxiv.org/abs/2611.09017)** — 3D generation benchmark spanning objects, scenes and interactive worlds with appearance, structure and behavior evaluation.
 - **[IChart2Code](https://arxiv.org/abs/2609.32413)** — Interactive chart code benchmark with browser execution and visual, data and interaction scores.
 - **[VegaChat](https://arxiv.org/abs/2601.15385)** · [artifacts](https://zenodo.org/records/17062309) — NL2VIS framework with deterministic specification scores and image-based visual scores.
-- **[RealChart2Code](https://github.com/Speakn0w/RealChart2Code)** **OSS** — Real-world chart replication, reproduction and refinement benchmark across seven chart categories and five libraries.
-- **[Chart2Code-Benchmark](https://github.com/CSU-JPG/Chart2Code)** **OSS** — Hierarchical benchmark for chart reproduction, editing and long-table-to-chart generation.
-- **[UIBenchKit](https://github.com/chinh02/UIBenchKit)** · [project](https://uibenchkit.com/) — Design-to-code evaluation toolkit with Playwright rendering, CLIP, code similarity and block-level visual metrics.
+- **[RealChart2Code](https://github.com/Speakn0w/RealChart2Code) ![Star](https://img.shields.io/github/stars/Speakn0w/RealChart2Code.svg?style=social&label=Star)** — Real-world chart replication, reproduction and refinement benchmark across seven chart categories and five libraries.
+- **[Chart2Code-Benchmark](https://github.com/CSU-JPG/Chart2Code) ![Star](https://img.shields.io/github/stars/CSU-JPG/Chart2Code.svg?style=social&label=Star)** — Hierarchical benchmark for chart reproduction, editing and long-table-to-chart generation.
+- **[UIBenchKit](https://github.com/chinh02/UIBenchKit) ![Star](https://img.shields.io/github/stars/chinh02/UIBenchKit.svg?style=social&label=Star)** · [project](https://uibenchkit.com/) — Design-to-code evaluation toolkit with Playwright rendering, CLIP, code similarity and block-level visual metrics.
 - **[WebUIBench](https://aclanthology.org/2025.findings-acl.815.pdf)** · [project](https://mail-tele-ai.github.io/projects/WebUIBench/index.html) — WebUI perception, HTML programming and screenshot-to-code benchmark with open webpage, image and QA data.
-- **[screenshotbench](https://github.com/Dan-Cleary/screenshotbench)** **OSS** — Cursor SDK benchmark for screenshot-to-React generation with sandbox rendering and rubric-based visual judging.
+- **[screenshotbench](https://github.com/Dan-Cleary/screenshotbench) ![Star](https://img.shields.io/github/stars/Dan-Cleary/screenshotbench.svg?style=social&label=Star)** — Cursor SDK benchmark for screenshot-to-React generation with sandbox rendering and rubric-based visual judging.
 - **[LIDA](https://aclanthology.org/2023.acl-demo.11/)** — Automated visualization generation from data using natural-language goals, code generation and visual recommendation.
 - **[Plots Made Quickly / NL2VIS](https://aclanthology.org/2024.lrec-main.1119/)** — Natural-language-to-visualization generation and evaluation with executable plotting code.
 
@@ -880,8 +880,8 @@ These tools turn source code, dependency data or a system description into navig
 
 - **[A Survey of Image-to-Code Generation for Software Engineering](https://arxiv.org/abs/2611.18575)** — Broad survey covering UI/front-end code, diagram-to-code, visual repair and visual testing code.
 - **[Beyond NL2Code](https://arxiv.org/abs/2606.15932)** — Multimodal code-intelligence survey with sections on UI generation, scientific visualization and structured graphics.
-- **[Awesome Visual Coding](https://github.com/kissshhot/Awesome-Visual-Coding)** — Source-audited research catalog focused on visual inputs, UI reconstruction, visual editing and render feedback.
-- **[Awesome-Code2Video](https://github.com/zsyverse/awesome-code2video)** — Cross-list for code-driven video, rendering programs and visual-generation benchmarks.
+- **[Awesome Visual Coding](https://github.com/kissshhot/Awesome-Visual-Coding) ![Star](https://img.shields.io/github/stars/kissshhot/Awesome-Visual-Coding.svg?style=social&label=Star)** — Source-audited research catalog focused on visual inputs, UI reconstruction, visual editing and render feedback.
+- **[Awesome-Code2Video](https://github.com/zsyverse/awesome-code2video) ![Star](https://img.shields.io/github/stars/zsyverse/awesome-code2video.svg?style=social&label=Star)** — Cross-list for code-driven video, rendering programs and visual-generation benchmarks.
 - **[Hugging Face WebSight article](https://huggingface.co/blog/websight)** — First-party overview of the WebSight screenshot/HTML dataset and Sightseer training setup.
 - **[VS Code Copilot visual context](https://code.visualstudio.com/docs/chat/copilot-chat-context)** — Official documentation for using screenshots, sketches and browser context when asking Copilot to modify code.
 - **[GitHub Copilot MCP documentation](https://docs.github.com/en/copilot/concepts/customizations/mcp)** — Official documentation for Playwright-backed browser interaction, page inspection and screenshots in Copilot agent workflows.
