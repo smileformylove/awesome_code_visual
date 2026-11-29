@@ -14,7 +14,7 @@
    <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
    <a href="https://github.com/smileformylove/awesome_code_visual"><img src="https://img.shields.io/github/last-commit/smileformylove/awesome_code_visual" alt="Last Commit"></a>
-   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-392%20checked-blue.svg" alt="Links checked"></a>
+   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-447%20checked-blue.svg" alt="Links checked"></a>
 </p>
 
 ---
@@ -24,6 +24,7 @@
 | If you want to… | Jump to |
 |---|---|
 | Turn a screenshot or mockup into frontend code | [🖼️ Visual → Code Research](#-visual--code-research) · [💿 Products](#-products) |
+| Turn a single image into a 3D asset or scene | [🧊 Single Image → 3D Assets and Scenes](#-single-image--3d-assets-and-scenes) |
 | Plan a UI generation or architecture workflow | [🧩 Visual Planning](#-visual-planning-editing-and-feedback) · [🗺️ Codebase Maps](#-codebase-maps-and-architecture-visualization) |
 | Render code as diagrams, charts, animation or 3D | [🎨 Code → Visual Rendering](#-code--visual-rendering) · [🧬 Graphics Synthesis](#-graphics-svg-and-diagram-program-synthesis) |
 | Turn charts, SVG or widgets into executable code | [🖼️ Visual → Code Research](#-visual--code-research) · [📏 Benchmarks](#-benchmarks-datasets-and-evaluation) |
@@ -40,7 +41,7 @@
   - Descriptions are factual and concise; primary paper, repository, documentation or first-party product sources are preferred.
   - Visual fidelity, rendering success, interaction correctness and code quality are separate outcomes.
   - Archived projects are moved to <a href="#archival">Archival</a> with a neutral status label.
-  - Links were checked with <code>python scripts/check_links.py README.md</code> on 2026-11-28; see the <a href="docs/VALIDATION.md">validation report</a>.
+  - Links were checked with <code>python scripts/check_links.py README.md</code> on 2026-11-29; see the <a href="docs/VALIDATION.md">validation report</a>.
 
 </details>
 
@@ -67,6 +68,7 @@
     </ul>
     <li><a href="#-code--visual-rendering">🎨 Code → Visual Rendering</a></li>
     <li><a href="#-visual--code-research">🖼️ Visual → Code Research</a></li>
+    <li><a href="#-single-image--3d-assets-and-scenes">🧊 Single Image → 3D Assets and Scenes</a></li>
     <li><a href="#-visual-planning-editing-and-feedback">🧩 Visual Planning, Editing and Feedback</a></li>
     <li><a href="#-graphics-svg-and-diagram-program-synthesis">🧬 Graphics, SVG and Diagram Synthesis</a></li>
     <li><a href="#-codebase-maps-and-architecture-visualization">🗺️ Codebase Maps and Architecture Visualization</a></li>
@@ -217,132 +219,192 @@ _Ordered by current GitHub stars. Star badges are live and change over time; thi
       [[code](https://github.com/visgl/deck.gl)] [[docs](https://deck.gl/)]
       _GPU-accelerated WebGL/WebGPU layers for large-scale data and geospatial visualization._
 
-26. **[Blockly](https://developers.google.com/blockly)**
+26. **[TRELLIS](https://github.com/microsoft/TRELLIS)**
+      ![Star](https://img.shields.io/github/stars/microsoft/TRELLIS.svg?style=social&label=Star)
+      [[code](https://github.com/microsoft/TRELLIS)]
+      _Image-conditioned 3D generation with structured latents and mesh decoders._
+
+27. **[Blockly](https://developers.google.com/blockly)**
       ![Star](https://img.shields.io/github/stars/google/blockly.svg?style=social&label=Star)
       [[code](https://github.com/google/blockly)] [[docs](https://developers.google.com/blockly)]
       _Toolkit for building block-based programming editors that generate source code._
 
-27. **[PlantUML](https://plantuml.com/)**
+28. **[PlantUML](https://plantuml.com/)**
       ![Star](https://img.shields.io/github/stars/plantuml/plantuml.svg?style=social&label=Star)
       [[code](https://github.com/plantuml/plantuml)] [[docs](https://plantuml.com/guide)]
       _Text-based UML and diagram language with command-line and server renderers._
 
-28. **[Gource](https://github.com/acaudwell/gource)**
+29. **[TRELLIS.2](https://github.com/microsoft/TRELLIS.2)**
+      ![Star](https://img.shields.io/github/stars/microsoft/TRELLIS.2.svg?style=social&label=Star)
+      [[code](https://github.com/microsoft/TRELLIS.2)]
+      _Single-image 3D asset generation with structured geometry and PBR materials._
+
+30. **[Gource](https://github.com/acaudwell/gource)**
       ![Star](https://img.shields.io/github/stars/acaudwell/gource.svg?style=social&label=Star)
       [[code](https://github.com/acaudwell/gource)]
       _Version-control history visualizer that renders repository activity as an animated tree._
 
-29. **[AntV G2](https://github.com/antvis/G2)**
+31. **[AntV G2](https://github.com/antvis/G2)**
       ![Star](https://img.shields.io/github/stars/antvis/G2.svg?style=social&label=Star)
       [[code](https://github.com/antvis/G2)] [[docs](https://g2.antv.antgroup.com/)]
       _Declarative grammar-based visualization library for interactive charts._
 
-30. **[AntV G6](https://github.com/antvis/G6)**
+32. **[AntV G6](https://github.com/antvis/G6)**
       ![Star](https://img.shields.io/github/stars/antvis/G6.svg?style=social&label=Star)
       [[code](https://github.com/antvis/G6)] [[docs](https://g6.antv.antgroup.com/)]
       _Graph visualization engine with interactive layouts, analysis and editing._
 
-31. **[Vega](https://vega.github.io/vega/)**
+33. **[Vega](https://vega.github.io/vega/)**
       ![Star](https://img.shields.io/github/stars/vega/vega.svg?style=social&label=Star)
       [[code](https://github.com/vega/vega)] [[docs](https://vega.github.io/vega/)]
       _Declarative JSON grammar that compiles data and interaction specifications into visual scenes._
 
-32. **[SVG.js](https://svgjs.dev/)**
+34. **[SVG.js](https://svgjs.dev/)**
       ![Star](https://img.shields.io/github/stars/svgdotjs/svg.js.svg?style=social&label=Star)
       [[code](https://github.com/svgdotjs/svg.js)]
       _JavaScript library for manipulating and animating SVG._
 
-33. **[Cytoscape.js](https://github.com/cytoscape/cytoscape.js)**
+35. **[Cytoscape.js](https://github.com/cytoscape/cytoscape.js)**
       ![Star](https://img.shields.io/github/stars/cytoscape/cytoscape.js.svg?style=social&label=Star)
       [[code](https://github.com/cytoscape/cytoscape.js)] [[docs](https://js.cytoscape.org/)]
       _Graph theory and network visualization library with interactive analysis APIs._
 
-34. **[drawio-skill](https://github.com/agents365-ai/drawio-skill)**
+36. **[drawio-skill](https://github.com/agents365-ai/drawio-skill)**
       ![Star](https://img.shields.io/github/stars/agents365-ai/drawio-skill.svg?style=social&label=Star)
       [[code](https://github.com/agents365-ai/drawio-skill)]
       _Agent skill that turns code, infrastructure and API specifications into maintainable editable draw.io diagrams._
 
-35. **[React Grab](https://github.com/aidenybai/react-grab)**
+37. **[React Grab](https://github.com/aidenybai/react-grab)**
       ![Star](https://img.shields.io/github/stars/aidenybai/react-grab.svg?style=social&label=Star)
       [[code](https://github.com/aidenybai/react-grab)]
       _Selects a visible React element and returns source-location context to a coding agent._
 
-36. **[PaperBanana](https://github.com/dwzhu-pku/PaperBanana)**
+38. **[PaperBanana](https://github.com/dwzhu-pku/PaperBanana)**
       ![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana.svg?style=social&label=Star)
       [[code](https://github.com/dwzhu-pku/PaperBanana)] [[paper](https://arxiv.org/abs/2601.23265)]
       _Agentic framework for publication-ready methodology diagrams and statistical plots with iterative visual refinement._
 
-37. **[AntV Infographic](https://github.com/antvis/Infographic)**
+39. **[TripoSR](https://github.com/VAST-AI-Research/TripoSR)**
+      ![Star](https://img.shields.io/github/stars/VAST-AI-Research/TripoSR.svg?style=social&label=Star)
+      [[code](https://github.com/VAST-AI-Research/TripoSR)]
+      _Fast feed-forward 3D object reconstruction from one image, with optional texture baking._
+
+40. **[AntV Infographic](https://github.com/antvis/Infographic)**
       ![Star](https://img.shields.io/github/stars/antvis/Infographic.svg?style=social&label=Star)
       [[code](https://github.com/antvis/Infographic)] [[docs](https://infographic.antv.vision/)]
       _Declarative infographic framework with templates, an editor, agent skill and high-quality SVG output._
 
-38. **[floorplan](https://github.com/haydenschmitty/floorplan)**
+41. **[floorplan](https://github.com/haydenschmitty/floorplan)**
       ![Star](https://img.shields.io/github/stars/haydenschmitty/floorplan.svg?style=social&label=Star)
       [[code](https://github.com/haydenschmitty/floorplan)]
       _Claude/Codex skill that maps codebases, endpoints and screens into interactive diagrams with health checks._
 
-39. **[stagewise](https://github.com/stagewise-io/stagewise)**
+42. **[stagewise](https://github.com/stagewise-io/stagewise)**
       ![Star](https://img.shields.io/github/stars/stagewise-io/stagewise.svg?style=social&label=Star)
       [[code](https://github.com/stagewise-io/stagewise)]
       _Browser-connected coding environment combining page inspection, debugging and source edits._
 
-40. **[CodeFlow](https://github.com/braedonsaunders/codeflow)**
+43. **[CodeFlow](https://github.com/braedonsaunders/codeflow)**
       ![Star](https://img.shields.io/github/stars/braedonsaunders/codeflow.svg?style=social&label=Star)
       [[code](https://github.com/braedonsaunders/codeflow)]
       _Interactive architecture map with dependency graphs, blast radius, ownership and security scans._
 
-41. **[flint-chart](https://github.com/microsoft/flint-chart)**
+44. **[Wonder3D](https://github.com/xxlong0/Wonder3D)**
+      ![Star](https://img.shields.io/github/stars/xxlong0/Wonder3D.svg?style=social&label=Star)
+      [[code](https://github.com/xxlong0/Wonder3D)]
+      _Single-image 3D reconstruction using cross-domain diffusion and normal fusion._
+
+45. **[InstantMesh](https://github.com/TencentARC/InstantMesh)**
+      ![Star](https://img.shields.io/github/stars/TencentARC/InstantMesh.svg?style=social&label=Star)
+      [[code](https://github.com/TencentARC/InstantMesh)]
+      _Feed-forward textured mesh generation from one image using sparse-view reconstruction._
+
+46. **[flint-chart](https://github.com/microsoft/flint-chart)**
       ![Star](https://img.shields.io/github/stars/microsoft/flint-chart.svg?style=social&label=Star)
       [[code](https://github.com/microsoft/flint-chart)]
       _Semantic MCP chart server with a unified input model, local PNG/SVG rendering and a live MCP App view._
 
-42. **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext)**
+47. **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext)**
       ![Star](https://img.shields.io/github/stars/CodeGraphContext/CodeGraphContext.svg?style=social&label=Star)
       [[code](https://github.com/CodeGraphContext/CodeGraphContext)]
       _MCP server that turns source code into a queryable graph of functions, classes, calls and imports._
 
-43. **[fframes](https://github.com/dmtrKovalenko/fframes)**
+48. **[fframes](https://github.com/dmtrKovalenko/fframes)**
       ![Star](https://img.shields.io/github/stars/dmtrKovalenko/fframes.svg?style=social&label=Star)
       [[code](https://github.com/dmtrKovalenko/fframes)]
       _Rust/SVG GPU video renderer that emits inspectable visual artifacts for code-driven media workflows._
 
-44. **[AntV AVA](https://github.com/antvis/AVA)**
+49. **[Pixal3D](https://github.com/TencentARC/Pixal3D)**
+      ![Star](https://img.shields.io/github/stars/TencentARC/Pixal3D.svg?style=social&label=Star)
+      [[code](https://github.com/TencentARC/Pixal3D)]
+      _Pixel-aligned single-image 3D generation with GLB and PBR material output._
+
+50. **[TripoSG](https://github.com/VAST-AI-Research/TripoSG)**
+      ![Star](https://img.shields.io/github/stars/VAST-AI-Research/TripoSG.svg?style=social&label=Star)
+      [[code](https://github.com/VAST-AI-Research/TripoSG)]
+      _High-fidelity image-to-3D shape generation with rectified-flow transformers._
+
+51. **[One-2-3-45](https://github.com/One-2-3-45/One-2-3-45)**
+      ![Star](https://img.shields.io/github/stars/One-2-3-45/One-2-3-45.svg?style=social&label=Star)
+      [[code](https://github.com/One-2-3-45/One-2-3-45)]
+      _Single-image to textured mesh reconstruction through synthesized views._
+
+52. **[AntV AVA](https://github.com/antvis/AVA)**
       ![Star](https://img.shields.io/github/stars/antvis/AVA.svg?style=social&label=Star)
       [[code](https://github.com/antvis/AVA)] [[docs](https://ava.antv.antgroup.com/)]
       _AI-assisted chart recommendation and visualization syntax generation toolkit._
 
-45. **[AntV GPT-Vis](https://github.com/antvis/GPT-Vis)**
+53. **[TripoSplat](https://github.com/VAST-AI-Research/TripoSplat)**
+      ![Star](https://img.shields.io/github/stars/VAST-AI-Research/TripoSplat.svg?style=social&label=Star)
+      [[code](https://github.com/VAST-AI-Research/TripoSplat)]
+      _Single-image generation of variable-density 3D Gaussian assets._
+
+54. **[OpenLRM](https://github.com/3DTopia/OpenLRM)**
+      ![Star](https://img.shields.io/github/stars/3DTopia/OpenLRM.svg?style=social&label=Star)
+      [[code](https://github.com/3DTopia/OpenLRM)]
+      _Open implementation of a large reconstruction model; released model weights are non-commercial._
+
+55. **[MIDI-3D](https://github.com/VAST-AI-Research/MIDI-3D)**
+      ![Star](https://img.shields.io/github/stars/VAST-AI-Research/MIDI-3D.svg?style=social&label=Star)
+      [[code](https://github.com/VAST-AI-Research/MIDI-3D)]
+      _Compositional multi-instance 3D scene generation from a single image._
+
+56. **[AntV GPT-Vis](https://github.com/antvis/GPT-Vis)**
       ![Star](https://img.shields.io/github/stars/antvis/GPT-Vis.svg?style=social&label=Star)
       [[code](https://github.com/antvis/GPT-Vis)] [[docs](https://gpt-vis.antv.vision/)]
       _AI-native declarative chart syntax and renderer for data-driven visual responses._
 
-46. **[draw-ui](https://github.com/oil-oil/draw-ui)**
+57. **[draw-ui](https://github.com/oil-oil/draw-ui)**
       ![Star](https://img.shields.io/github/stars/oil-oil/draw-ui.svg?style=social&label=Star)
       [[code](https://github.com/oil-oil/draw-ui)]
       _Codex/Claude skill for reconstructing webpages from UI references._
 
-47. **[motlab](https://github.com/staryone/motlab)**
+58. **[motlab](https://github.com/staryone/motlab)**
       ![Star](https://img.shields.io/github/stars/staryone/motlab.svg?style=social&label=Star)
       [[code](https://github.com/staryone/motlab)]
       _Code-based video engine and agent skill using headless browser/WebCodecs with SVG, PNG and 3D assets._
 
-48. **[visualise](https://github.com/bentossell/visualise)**
+59. **[visualise](https://github.com/bentossell/visualise)**
       ![Star](https://img.shields.io/github/stars/bentossell/visualise.svg?style=social&label=Star)
       [[code](https://github.com/bentossell/visualise)]
       _Agent skill for rendering inline SVG diagrams, HTML widgets, charts and explainers._
 
-49. **[ztd-charts](https://github.com/Junhan2/ztd-charts)**
+60. **[ztd-charts](https://github.com/Junhan2/ztd-charts)**
       ![Star](https://img.shields.io/github/stars/Junhan2/ztd-charts.svg?style=social&label=Star)
       [[code](https://github.com/Junhan2/ztd-charts)]
       _Schema-driven animated React charts with CLI, MCP and agent-skill validation plus SVG/PNG/HTML rendering._
 
-50. **[cc-blender-skill](https://github.com/RobLe3/cc-blender-skill)**
+61. **[Mira-Scene](https://github.com/VAST-AI-Research/Mira-Scene)**
+      ![Star](https://img.shields.io/github/stars/VAST-AI-Research/Mira-Scene.svg?style=social&label=Star)
+      [[code](https://github.com/VAST-AI-Research/Mira-Scene)]
+      _Editable scene reconstruction from one image with pixel-aligned object layouts._
+
+62. **[cc-blender-skill](https://github.com/RobLe3/cc-blender-skill)**
       ![Star](https://img.shields.io/github/stars/RobLe3/cc-blender-skill.svg?style=social&label=Star)
       [[code](https://github.com/RobLe3/cc-blender-skill)]
       _Portable coding-agent skills for Blender modeling, materials, lighting, cameras, rendering and export._
 
-51. **[visualize](https://github.com/display-dev/visualize)**
+63. **[visualize](https://github.com/display-dev/visualize)**
       ![Star](https://img.shields.io/github/stars/display-dev/visualize.svg?style=social&label=Star)
       [[code](https://github.com/display-dev/visualize)]
       _Coding-agent skill for on-brand HTML artifacts with teach, refine, review and polish loops._
@@ -350,97 +412,102 @@ _Ordered by current GitHub stars. Star badges are live and change over time; thi
 <details>
   <summary>🌱 <b>Emerging projects</b> — smaller or newer open-source projects (click to expand)</summary>
 
-52. **[code-video](https://github.com/Changroro/code-video)**
+64. **[code-video](https://github.com/Changroro/code-video)**
       ![Star](https://img.shields.io/github/stars/Changroro/code-video.svg?style=social&label=Star)
       [[code](https://github.com/Changroro/code-video)]
       _Agent skill for researching a topic and rendering hand-drawn or 8-bit promo videos entirely in code._
 
-53. **[agent-html](https://github.com/QingYunA/agent-html)**
+65. **[agent-html](https://github.com/QingYunA/agent-html)**
       ![Star](https://img.shields.io/github/stars/QingYunA/agent-html.svg?style=social&label=Star)
       [[code](https://github.com/QingYunA/agent-html)]
       _Zero-dependency offline HTML dashboards and reports with inline SVG charts and deterministic validation._
 
-54. **[dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender)**
+66. **[dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender)**
       ![Star](https://img.shields.io/github/stars/dcc-mcp/dcc-mcp-blender.svg?style=social&label=Star)
       [[code](https://github.com/dcc-mcp/dcc-mcp-blender)]
       _Typed Blender MCP add-on for model, edit and render operations from coding agents._
 
-55. **[blendrelay-mcp](https://github.com/shefq/blendrelay-mcp)**
+67. **[blendrelay-mcp](https://github.com/shefq/blendrelay-mcp)**
       ![Star](https://img.shields.io/github/stars/shefq/blendrelay-mcp.svg?style=social&label=Star)
       [[code](https://github.com/shefq/blendrelay-mcp)]
       _Blender add-on and MCP bridge for text, image or sketch-driven 3D modeling and scene edits._
 
-56. **[AgentDraw](https://github.com/agentdraw/agentdraw)**
+68. **[AgentDraw](https://github.com/agentdraw/agentdraw)**
       ![Star](https://img.shields.io/github/stars/agentdraw/agentdraw.svg?style=social&label=Star)
       [[code](https://github.com/agentdraw/agentdraw)]
       _Local-first editable whiteboard that converts agent-authored SVG or Mermaid into themed boards and exports._
 
-57. **[Arc](https://github.com/hudsonkit/arc)**
+69. **[Arc](https://github.com/hudsonkit/arc)**
       ![Star](https://img.shields.io/github/stars/hudsonkit/arc.svg?style=social&label=Star)
       [[code](https://github.com/hudsonkit/arc)]
       _Typed architecture diagrams with validation, layout, structural diffs, rendering, an editor and an MCP server._
 
-58. **[AgentVision](https://github.com/amitpatole/agent-vision)**
+70. **[AgentVision](https://github.com/amitpatole/agent-vision)**
       ![Star](https://img.shields.io/github/stars/amitpatole/agent-vision.svg?style=social&label=Star)
       [[code](https://github.com/amitpatole/agent-vision)]
       _Render → see → report → fix → re-render → diff loop for coding agents._
 
-59. **[visual-annotator](https://github.com/wernerstrauch/visual-annotator)**
+71. **[Fysiverse-3D-Vision](https://github.com/Fysics-AI/Fysiverse-3D-Vision)**
+      ![Star](https://img.shields.io/github/stars/Fysics-AI/Fysiverse-3D-Vision.svg?style=social&label=Star)
+      [[code](https://github.com/Fysics-AI/Fysiverse-3D-Vision)]
+      _Single-image scene reconstruction with object assets, spatial layout estimation and GLB assembly._
+
+72. **[visual-annotator](https://github.com/wernerstrauch/visual-annotator)**
       ![Star](https://img.shields.io/github/stars/wernerstrauch/visual-annotator.svg?style=social&label=Star)
       [[code](https://github.com/wernerstrauch/visual-annotator)]
       _Chrome extension for annotating web pages, capturing screenshots and copying structured feedback for agents._
 
-60. **[screenshot-feedback-hook-mcp](https://github.com/lkh081231/screenshot-feedback-hook-mcp)**
+73. **[screenshot-feedback-hook-mcp](https://github.com/lkh081231/screenshot-feedback-hook-mcp)**
       ![Star](https://img.shields.io/github/stars/lkh081231/screenshot-feedback-hook-mcp.svg?style=social&label=Star)
       [[code](https://github.com/lkh081231/screenshot-feedback-hook-mcp)]
       _Cross-platform MCP server and Claude Code hook that sends screenshots and structured visual feedback to agents._
 
-61. **[AfterPrompt](https://github.com/YTdou/AfterPrompt)**
+74. **[AfterPrompt](https://github.com/YTdou/AfterPrompt)**
       ![Star](https://img.shields.io/github/stars/YTdou/AfterPrompt.svg?style=social&label=Star)
       [[code](https://github.com/YTdou/AfterPrompt)]
       _Visual editor for iterating on AI-generated HTML/SVG artifacts._
 
-62. **[gen-chart](https://github.com/gen-chart/gen-chart)**
+75. **[gen-chart](https://github.com/gen-chart/gen-chart)**
       ![Star](https://img.shields.io/github/stars/gen-chart/gen-chart.svg?style=social&label=Star)
       [[code](https://github.com/gen-chart/gen-chart)]
       _Agent skill that turns data into polished interactive charts with standalone HTML/SVG and preview output._
 
-63. **[shotback](https://github.com/DCCA/shotback)**
+76. **[shotback](https://github.com/DCCA/shotback)**
       ![Star](https://img.shields.io/github/stars/DCCA/shotback.svg?style=social&label=Star)
       [[code](https://github.com/DCCA/shotback)]
       _Chrome extension for screenshot review, annotation and LLM-assisted visual feedback that agents can act on._
 
-64. **[project-map](https://github.com/perweum/project-map)**
+77. **[project-map](https://github.com/perweum/project-map)**
       ![Star](https://img.shields.io/github/stars/perweum/project-map.svg?style=social&label=Star)
       [[code](https://github.com/perweum/project-map)]
       _Interactive repository architecture map linking scripts, services, agents, people and outputs to source files._
 
-65. **[Design Diagrams](https://github.com/FlyAIBox/design-diagrams)**
+78. **[Design Diagrams](https://github.com/FlyAIBox/design-diagrams)**
       ![Star](https://img.shields.io/github/stars/FlyAIBox/design-diagrams.svg?style=social&label=Star)
       [[code](https://github.com/FlyAIBox/design-diagrams)]
       _Evidence-grounded agent skill that emits editable SVG plus high-resolution PNG diagrams from code, documents or screenshots._
 
-66. **[herdr-diagrams](https://github.com/jellespijker/herdr-diagrams)**
+79. **[herdr-diagrams](https://github.com/jellespijker/herdr-diagrams)**
       ![Star](https://img.shields.io/github/stars/jellespijker/herdr-diagrams.svg?style=social&label=Star)
       [[code](https://github.com/jellespijker/herdr-diagrams)]
       _Agent diagram viewer that renders Mermaid, PlantUML, Structurizr, D2 and Graphviz beside the coding session._
 
-67. **[flow-diagram-skill](https://github.com/yokingma/flow-diagram-skill)**
+80. **[flow-diagram-skill](https://github.com/yokingma/flow-diagram-skill)**
       ![Star](https://img.shields.io/github/stars/yokingma/flow-diagram-skill.svg?style=social&label=Star)
       [[code](https://github.com/yokingma/flow-diagram-skill)]
       _Agent skill for editable static or animated system and process diagrams._
 
-68. **[diago](https://github.com/amirtaherkhani/diago)**
+81. **[diago](https://github.com/amirtaherkhani/diago)**
       ![Star](https://img.shields.io/github/stars/amirtaherkhani/diago.svg?style=social&label=Star)
       [[code](https://github.com/amirtaherkhani/diago)]
       _Evidence-grounded architecture diagrams for Codex and Claude Code with deterministic renderers and standalone HTML._
 
-69. **[RepoMap](https://github.com/samkitk/repomap)**
+82. **[RepoMap](https://github.com/samkitk/repomap)**
       ![Star](https://img.shields.io/github/stars/samkitk/repomap.svg?style=social&label=Star)
       [[code](https://github.com/samkitk/repomap)]
       _Claude Code skill that turns a repository into a four-lane interactive HTML architecture map with provenance labels._
 
-70. **[VF-Coder](https://github.com/leozhilin/VF_Coder)**
+83. **[VF-Coder](https://github.com/leozhilin/VF_Coder)**
       ![Star](https://img.shields.io/github/stars/leozhilin/VF_Coder.svg?style=social&label=Star)
       [[code](https://github.com/leozhilin/VF_Coder)]
       _Vision-feedback multi-agent system and InteractGUI benchmark for debugging desktop GUI code._
@@ -607,6 +674,40 @@ These projects treat source code or a declarative specification as the visual so
 - **[Widget2Code](https://arxiv.org/abs/2512.19918)** · [project](https://djanghao.github.io/widget2code/) — Converts visual widgets into React/HTML/CSS through a widget-level multimodal pipeline.
 - **[Figma2Code](https://arxiv.org/abs/2604.13648)** — Uses Figma metadata, assets and screenshots for multimodal design-to-code generation.
 - **[Asset-Grounded Screenshot-to-Code](https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00059.html)** — Studies screenshot reconstruction while grounding outputs in the assets visible in the reference image.
+
+## 🧊 Single Image → 3D Assets and Scenes
+
+A single view does not uniquely reveal hidden geometry. These systems infer unseen surfaces or nearby views from learned priors; check each project's output representation and license before treating it as a mesh, scene reconstruction or production asset.
+
+### Object-centered mesh and asset generation
+
+- **[TripoSR](https://github.com/VAST-AI-Research/TripoSR)** · [paper](https://arxiv.org/abs/2403.02151) — Fast feed-forward object mesh reconstruction from one image, with optional texture baking.
+- **[Wonder3D](https://github.com/xxlong0/Wonder3D)** · [paper](https://arxiv.org/abs/2310.15008) — Generates consistent color images and normal maps for multiple views, then fuses them into a textured mesh.
+- **[One-2-3-45](https://github.com/One-2-3-45/One-2-3-45)** · [paper](https://arxiv.org/abs/2306.16928) — Synthesizes views from one image and reconstructs a textured 3D mesh.
+- **[OpenLRM](https://github.com/3DTopia/OpenLRM)** · [paper](https://arxiv.org/abs/2311.04400) — Open implementation of a large reconstruction model for single-image-to-3D; released weights are non-commercial.
+- **[InstantMesh](https://github.com/TencentARC/InstantMesh)** · [paper](https://arxiv.org/abs/2404.07191) — Produces sparse views and reconstructs a mesh with a feed-forward large reconstruction model.
+- **[Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d)** — Fast single-image mesh generation with UV unwrapping, texture baking and material parameters; model access is gated.
+- **[SPAR3D](https://github.com/Stability-AI/stable-point-aware-3d)** · [paper](https://arxiv.org/abs/2501.04689) — Adds an image-derived, editable point cloud to improve single-image object reconstruction, especially on the back side; model access is gated.
+- **[Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)** — Two-stage image-to-3D shape and PBR material generation under Tencent's custom model terms.
+- **[TripoSG](https://github.com/VAST-AI-Research/TripoSG)** · [paper](https://arxiv.org/abs/2502.06608) — High-fidelity image-conditioned 3D shape generation with rectified-flow transformers.
+- **[TRELLIS](https://github.com/microsoft/TRELLIS)** · [paper](https://arxiv.org/abs/2412.01506) — Image-to-3D generation through structured 3D latents, with multiple asset representations and decoders.
+- **[TRELLIS.2](https://github.com/microsoft/TRELLIS.2)** — High-fidelity single-image asset generation with complex geometry and PBR surface attributes.
+- **[Pixal3D](https://github.com/TencentARC/Pixal3D)** · [paper](https://arxiv.org/abs/2605.10922) — Pixel-aligned generation of a 3D mesh from one image, with GLB output.
+
+### 3D Gaussian representations and nearby-view synthesis
+
+- **[SHARP](https://github.com/apple-aiml-research/ml-sharp)** · [paper](https://arxiv.org/abs/2512.10685) · [project](https://apple.github.io/ml-sharp/) — Predicts a 3D Gaussian scene from one photograph for photorealistic nearby-view rendering; it does not produce a full object mesh.
+- **[TripoSplat](https://github.com/VAST-AI-Research/TripoSplat)** · [paper](https://arxiv.org/abs/2605.16355) — Converts one image into a variable-density 3D Gaussian asset rather than a polygon mesh.
+
+### Multi-object scene generation and reconstruction
+
+- **[SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects)** · [paper](https://arxiv.org/abs/2511.16624) — Predicts object geometry, texture and layout from a scene image; code and weights use the SAM License.
+- **[MIDI-3D](https://github.com/VAST-AI-Research/MIDI-3D)** · [paper](https://arxiv.org/abs/2412.03558) — Generates multiple spatially related 3D instances together from one image.
+- **[Mira-Scene](https://github.com/VAST-AI-Research/Mira-Scene)** · [paper](https://arxiv.org/abs/2609.23796) · [project](https://sunyangtian.github.io/Mira-Scene-web/) — Builds an editable scene from one image using instance segmentation, depth, object meshes and scene assembly.
+- **[REST3D](https://github.com/ShirleyMaxx/REST3D)** · [paper](https://arxiv.org/abs/2605.30338) — Reconstructs physically stable scenes from one image for interactive physics inspection; requires a Gemini API key and is CC BY-NC 4.0.
+- **[Fysiverse-3D-Vision](https://github.com/Fysics-AI/Fysiverse-3D-Vision)** · [paper](https://arxiv.org/abs/2609.25741) — Assembles an editable indoor scene from one RGB image using object masks, generated assets and estimated transforms; third-party model terms vary.
+- **[GenIA](https://github.com/facebookresearch/GenIA)** · [paper](https://arxiv.org/abs/2610.12388) — Aligns a generative object prior to one image, a few views or monocular video; the project is CC BY-NC 4.0.
+- **[WonderWorld](https://github.com/KovenYu/WonderWorld)** · [paper](https://arxiv.org/abs/2406.09394) · [project](https://kovenyu.com/WonderWorld/) — Extends a starting image into connected scenes through user-directed camera movement and text prompts.
 
 ## 🧩 Visual Planning, Editing and Feedback
 
@@ -798,6 +899,6 @@ These tools turn source code, dependency data or a system description into navig
 
 ## Scope Boundaries
 
-This list separates six roles: Products are usable systems; Code → Visual Rendering starts from source or a declarative spec; Visual → Code starts from an image, design, video or visual widget; Planning, Editing and Feedback closes the render-and-revise loop; Codebase Maps explain source structure; Benchmarks and datasets evaluate one or more of these roles. A project may appear in a product shortlist and one topical section when those entries answer different discovery questions.
+This list separates seven roles: Products are usable systems; Code → Visual Rendering starts from source or a declarative spec; Visual → Code starts from an image, design, video or visual widget; Single Image → 3D produces object assets or scene representations; Planning, Editing and Feedback closes the render-and-revise loop; Codebase Maps explain source structure; Benchmarks and datasets evaluate one or more of these roles. A project may appear in a product shortlist and one topical section when those entries answer different discovery questions.
 
 This list does not claim to cover every visualization library, no-code builder, GUI agent, CAD system, game engine, or text-only coding assistant. A project is included when the visual artifact is part of the code-generation, code-editing, code-planning, rendering, inspection or evaluation loop. Product descriptions reflect official documentation and may lag current releases.
