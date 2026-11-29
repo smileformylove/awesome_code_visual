@@ -4,21 +4,21 @@
 
 ## What was checked
 
-- 548 unique HTTP(S) URLs were extracted from `README.md`.
+- 556 unique HTTP(S) URLs were extracted from `README.md`.
 - The link checker used concurrent `GET` requests with a browser user agent, a `HEAD` fallback, and retries for transient network, rate-limit and server errors; it follows redirects with a 10-second timeout.
-- Result at review time: **548 resolved, 0 requiring manual review**.
+- Result at review time: **556 resolved, 0 requiring manual review**.
 - The checker confirms URL resolution only. It does not certify a paper's claims, repository health, license compatibility, product pricing, or current feature availability.
 
 ## Source mix
 
 | Host family | Links |
 | --- | ---: |
-| GitHub | 181 |
-| arXiv | 93 |
-| Shields badges | 181 |
+| GitHub | 183 |
+| arXiv | 94 |
+| Shields badges | 183 |
 | Hugging Face | 5 |
 | ACL Anthology | 3 |
-| Other first-party sites | 85 |
+| Other first-party sites | 88 |
 
 ## Search and inclusion notes
 

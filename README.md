@@ -14,7 +14,7 @@
    <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
    <a href="https://github.com/smileformylove/awesome_code_visual"><img src="https://img.shields.io/github/last-commit/smileformylove/awesome_code_visual" alt="Last Commit"></a>
-   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-548%20checked-blue.svg" alt="Links checked"></a>
+   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-556%20checked-blue.svg" alt="Links checked"></a>
 </p>
 
 ---
@@ -605,6 +605,8 @@ These projects treat source code or a declarative specification as the visual so
 - **[Manim Community](https://github.com/ManimCommunity/manim) ![Star](https://img.shields.io/github/stars/ManimCommunity/manim.svg?style=social&label=Star)** — Python engine for programmatic mathematical animations and explanatory scenes.
 - **[Motion Canvas](https://github.com/motion-canvas/motion-canvas) ![Star](https://img.shields.io/github/stars/motion-canvas/motion-canvas.svg?style=social&label=Star)** — TypeScript library and editor for code-driven 2D animations with live preview.
 - **[Remotion](https://github.com/remotion-dev/remotion) ![Star](https://img.shields.io/github/stars/remotion-dev/remotion.svg?style=social&label=Star)** — React-based video creation framework that renders compositions from code and data.
+- **[Code Video Model](https://code-video-model.github.io/)** · [tech report](https://code-video-model.github.io/tech_report.pdf) · [code](https://github.com/code-video-model/CodeVideoModel) ![Star](https://img.shields.io/github/stars/code-video-model/CodeVideoModel.svg?style=social&label=Star) — Uses a code-rendered proxy video and reference image to control the structure and appearance of generated video.
+- **[Invoker-Render / Code World Model 2.0](https://arxiv.org/abs/2611.22925)** · [project](https://www.inclusion-ai.org/CodeWorldModel/) · [code](https://github.com/inclusionAI/CodeWorldModel) ![Star](https://img.shields.io/github/stars/inclusionAI/CodeWorldModel.svg?style=social&label=Star) — Proxy-conditioned video renderer for offline creation and four-step causal streaming, with controllable structure, camera and motion.
 - **[p5.js](https://github.com/processing/p5.js) ![Star](https://img.shields.io/github/stars/processing/p5.js.svg?style=social&label=Star)** — JavaScript creative-coding library for interactive 2D graphics, animation and audiovisual sketches.
 - **[Three.js](https://github.com/mrdoob/three.js) ![Star](https://img.shields.io/github/stars/mrdoob/three.js.svg?style=social&label=Star)** — JavaScript 3D engine for rendering scenes in WebGL/WebGPU and related browser APIs.
 - **[PixiJS](https://github.com/pixijs/pixijs) ![Star](https://img.shields.io/github/stars/pixijs/pixijs.svg?style=social&label=Star)** — High-performance 2D rendering engine for interactive graphics and games.
