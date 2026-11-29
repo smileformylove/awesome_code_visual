@@ -14,7 +14,7 @@
    <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
    <a href="https://github.com/smileformylove/awesome_code_visual"><img src="https://img.shields.io/github/last-commit/smileformylove/awesome_code_visual" alt="Last Commit"></a>
-   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-556%20checked-blue.svg" alt="Links checked"></a>
+   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-564%20checked-blue.svg" alt="Links checked"></a>
 </p>
 
 ---
@@ -706,6 +706,8 @@ A single view does not uniquely reveal hidden geometry. These systems infer unse
 - **[SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects) ![Star](https://img.shields.io/github/stars/facebookresearch/sam-3d-objects.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2511.16624) — Predicts object geometry, texture and layout from a scene image; code and weights use the SAM License.
 - **[MIDI-3D](https://github.com/VAST-AI-Research/MIDI-3D) ![Star](https://img.shields.io/github/stars/VAST-AI-Research/MIDI-3D.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2412.03558) — Generates multiple spatially related 3D instances together from one image.
 - **[Mira-Scene](https://github.com/VAST-AI-Research/Mira-Scene) ![Star](https://img.shields.io/github/stars/VAST-AI-Research/Mira-Scene.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2609.23796) · [project](https://sunyangtian.github.io/Mira-Scene-web/) — Builds an editable scene from one image using instance segmentation, depth, object meshes and scene assembly.
+- **[One2Scene](https://arxiv.org/abs/2602.19766)** · [project](https://one2scene5406.github.io/) · [code](https://github.com/Wang-pengfei/One2Scene) ![Star](https://img.shields.io/github/stars/Wang-pengfei/One2Scene.svg?style=social&label=Star) — Builds an explorable scene from one image using generated panorama anchors, a Gaussian-splatting geometry scaffold and novel-view synthesis.
+- **[SceneReGen](https://arxiv.org/abs/2608.23930)** — Generates complete object meshes from a scene image and instance masks, then assembles them in a shared observation-aligned frame.
 - **[REST3D](https://github.com/ShirleyMaxx/REST3D) ![Star](https://img.shields.io/github/stars/ShirleyMaxx/REST3D.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2605.30338) — Reconstructs physically stable scenes from one image for interactive physics inspection; requires a Gemini API key and is CC BY-NC 4.0.
 - **[Fysiverse-3D-Vision](https://github.com/Fysics-AI/Fysiverse-3D-Vision) ![Star](https://img.shields.io/github/stars/Fysics-AI/Fysiverse-3D-Vision.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2609.25741) — Assembles an editable indoor scene from one RGB image using object masks, generated assets and estimated transforms; third-party model terms vary.
 - **[GenIA](https://github.com/facebookresearch/GenIA) ![Star](https://img.shields.io/github/stars/facebookresearch/GenIA.svg?style=social&label=Star)** · [paper](https://arxiv.org/abs/2610.12388) — Aligns a generative object prior to one image, a few views or monocular video; the project is CC BY-NC 4.0.
@@ -753,6 +755,7 @@ A single view does not uniquely reveal hidden geometry. These systems infer unse
 - **[Visual Sketching](https://damorim.github.io/publications/damorim-etal-icsenier2020.pdf)** — Explores image-sketch-to-code synthesis in programming education.
 - **[MaLiang-Harness](https://arxiv.org/abs/2609.34309)** — Revision-aware graphics generation around persistent executable programs, rendering and visual verification.
 - **[PaperBanana](https://arxiv.org/abs/2601.23265)** · [code](https://github.com/dwzhu-pku/PaperBanana) ![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana.svg?style=social&label=Star) — Agentic pipeline for publication-ready methodology diagrams and statistical plots with retrieval, planning, rendering and self-critique.
+- **[FigTree](https://arxiv.org/abs/2609.01006)** · [code](https://github.com/yepengliu/FigTree) ![Star](https://img.shields.io/github/stars/yepengliu/FigTree.svg?style=social&label=Star) — Recursively builds editable scientific figures as SVG programs and repairs rendered defects against their source statements.
 - **[Hierarchical SVG Tokenization](https://arxiv.org/abs/2604.05072)** — Executable geometric-segment tokenization for scalable SVG generation that preserves structural validity.
 - **[Symbolic Graphics Programming with LLMs](https://arxiv.org/abs/2509.05208)** — Reinforcement learning with verifiable and cross-modal rewards for SVG program synthesis.
 - **[Awesome-Code2Video](https://github.com/zsyverse/awesome-code2video) ![Star](https://img.shields.io/github/stars/zsyverse/awesome-code2video.svg?style=social&label=Star)** — Cross-index of code-driven video and graphics systems, including image-to-renderable-code and diagram-generation benchmarks.
