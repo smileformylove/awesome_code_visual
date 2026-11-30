@@ -4,21 +4,21 @@
 
 ## What was checked
 
-- 564 unique HTTP(S) URLs were extracted from `README.md`.
+- 570 unique HTTP(S) URLs were extracted from `README.md`.
 - The link checker used concurrent `GET` requests with a browser user agent, a `HEAD` fallback, and retries for transient network, rate-limit and server errors; it follows redirects with a 10-second timeout.
-- Result at review time: **564 resolved, 0 requiring manual review**.
+- Result at review time: **569 resolved, 1 requiring manual review**.
 - The checker confirms URL resolution only. It does not certify a paper's claims, repository health, license compatibility, product pricing, or current feature availability.
 
 ## Source mix
 
 | Host family | Links |
 | --- | ---: |
-| GitHub | 184 |
-| arXiv | 97 |
-| Shields badges | 185 |
-| Hugging Face | 5 |
+| GitHub | 185 |
+| arXiv | 98 |
+| Shields badges | 186 |
+| Hugging Face | 7 |
 | ACL Anthology | 3 |
-| Other first-party sites | 90 |
+| Other first-party sites | 91 |
 
 ## Search and inclusion notes
 
@@ -28,6 +28,7 @@
 - Hosted products are separated from research and open source because their capabilities and terms change independently.
 - The [Awesome Visual Coding](https://github.com/kissshhot/Awesome-Visual-Coding) index was used as a discovery cross-list, then entries were rechecked against their primary sources and expanded with code-driven rendering, architecture visualization, single-image-to-3D repositories and additional regional resources.
 - VibeVideoAgent is listed as both a perceptual-feedback method and its MCP implementation; VibeVideoBench is listed separately as the associated code-driven video benchmark with its paper, evaluation code and task dataset.
+- The Render Structure Uncertainty entry points to its Harvard DASH publication record; DASH returned HTTP 429 during automated checking, so that one URL needs a manual retry.
 - The 63 numbered Open-Source products were sorted against live GitHub star counts on the review date; 20 projects below 100 stars are in the collapsed Emerging projects group. Other GitHub repository links carry live star badges; GitLab stars are shown as a dated count because Shields.io does not support GitLab star badges in Markdown images.
 
 Run the check again before publishing updates:

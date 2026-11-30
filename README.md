@@ -14,7 +14,7 @@
    <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
    <a href="https://github.com/smileformylove/awesome_code_visual"><img src="https://img.shields.io/github/last-commit/smileformylove/awesome_code_visual" alt="Last Commit"></a>
-   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-564%20checked-blue.svg" alt="Links checked"></a>
+   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-570%20checked-blue.svg" alt="Links checked"></a>
 </p>
 
 ---
@@ -730,7 +730,7 @@ A single view does not uniquely reveal hidden geometry. These systems infer unse
 - **[Render-in-the-Loop](https://arxiv.org/abs/2604.20730)** — Uses intermediate rendering during visual program generation rather than waiting for a final program output.
 - **[WebGen-Agent](https://arxiv.org/abs/2509.22644)** — Website-generation agent combining screenshot appearance scores, GUI-agent functional feedback and backtracking.
 - **[WebGen-Bench](https://arxiv.org/abs/2505.03733)** — Multi-file interactive website benchmark evaluated through web navigation and execution.
-- **[Render Structure Uncertainty](https://neurips.cc/virtual/2026/poster/154842)** — Post-generation HTML repair that identifies uncertain DOM regions, renders local candidates and reranks repairs against a target screenshot.
+- **[Render Structure Uncertainty](https://dash.harvard.edu/entities/publication/d21284a4-94ab-4ddd-a95d-65f4efdb7337)** — Post-generation HTML repair that identifies uncertain DOM regions, renders local candidates and reranks repairs against a target screenshot.
 - **[VinciCoder](https://arxiv.org/abs/2511.00391)** — Coarse-to-fine visual reinforcement learning for multimodal code generation where textual metrics can disagree with visual equivalence.
 - **[VF-Coder](https://arxiv.org/abs/2604.19750)** · [code](https://github.com/leozhilin/VF_Coder) ![Star](https://img.shields.io/github/stars/leozhilin/VF_Coder.svg?style=social&label=Star) — Vision-feedback multi-agent GUI debugging system released with InteractGUI Bench and executable interaction checks.
 - **[VibeVideoAgent](https://arxiv.org/abs/2611.34237)** · [code](https://github.com/Kling-Keye/VibeVideoAgent) ![Star](https://img.shields.io/github/stars/Kling-Keye/VibeVideoAgent.svg?style=social&label=Star) — Training-free MCP perceptual loop for code-driven video authoring, with staged previews, multimodal requirement checks and revision comparisons.
@@ -883,6 +883,10 @@ These tools turn source code, dependency data or a system description into navig
 - **[screenshotbench](https://github.com/Dan-Cleary/screenshotbench) ![Star](https://img.shields.io/github/stars/Dan-Cleary/screenshotbench.svg?style=social&label=Star)** — Cursor SDK benchmark for screenshot-to-React generation with sandbox rendering and rubric-based visual judging.
 - **[LIDA](https://aclanthology.org/2023.acl-demo.11/)** — Automated visualization generation from data using natural-language goals, code generation and visual recommendation.
 - **[Plots Made Quickly / NL2VIS](https://aclanthology.org/2024.lrec-main.1119/)** — Natural-language-to-visualization generation and evaluation with executable plotting code.
+
+### Embodied visual coding and simulation
+
+- **[RoboUniverse-10K](https://arxiv.org/abs/2611.31002)** · [project](https://lab.einsia.ai/) · [evaluation code](https://github.com/Einsia/RoboUniverse-10K) ![Star](https://img.shields.io/github/stars/Einsia/RoboUniverse-10K.svg?style=social&label=Star) · [dataset](https://huggingface.co/datasets/Einsia/RoboUniverse-10K) · [model](https://huggingface.co/Einsia/RoboUniverse-35B-A3B) — Real-to-sim benchmark with 10,807 resettable physics environments for coding agents that control robots through executable programs; includes a 500-task held-out evaluation. The evaluation code is Apache-2.0.
 
 ## 📰 Articles, Surveys and Cross-lists
 
