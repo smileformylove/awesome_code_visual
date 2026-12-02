@@ -14,7 +14,7 @@
    <a href="https://github.com/sindresorhus/awesome"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
    <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
    <a href="https://github.com/smileformylove/awesome_code_visual"><img src="https://img.shields.io/github/last-commit/smileformylove/awesome_code_visual" alt="Last Commit"></a>
-   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-570%20checked-blue.svg" alt="Links checked"></a>
+   <a href="docs/VALIDATION.md"><img src="https://img.shields.io/badge/links-630%20checked-blue.svg" alt="Links checked"></a>
 </p>
 
 ---
@@ -615,6 +615,43 @@ These projects treat source code or a declarative specification as the visual so
 - **[svgent](https://github.com/zakideee/svgent) ![Star](https://img.shields.io/github/stars/zakideee/svgent.svg?style=social&label=Star)** — Scriptable agent sessions rendered and exported as SVG, PNG, WebP, GIF or MP4 through a browser studio and CLI.
 - **[PaperBanana](https://github.com/dwzhu-pku/PaperBanana) ![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana.svg?style=social&label=Star)** — Agentic framework for publication-ready methodology diagrams and statistical plots with iterative visual refinement.
 
+### Generative renderers, world models and executable proxies
+
+- **[Video Models as Native 4D Renderers](https://arxiv.org/abs/2608.00094)** — Conditions video diffusion on animated meshes, camera paths and neural 4D G-buffers for world-grounded rendering.
+- **[Code World Model](https://arxiv.org/abs/2608.25927)** — Uses a coding agent to specify world state, rules and camera, then renders depth and semantic-ID proxies into video.
+- **[Programmable World Model](https://arxiv.org/abs/2609.10540)** — Encodes entities, state, rules and camera through programmable spatial control maps.
+- **[CoDeR](https://arxiv.org/abs/2609.26458)** — Couples executable world plans and multi-agent rules with diffusion rendering for open-ended world modeling.
+- **[CoCode-World](https://arxiv.org/abs/2611.15602)** — Shares a 3D proxy representation across multi-player world-model views and identities.
+- **[SolarRenderer](https://arxiv.org/abs/2610.28630)** — Few-step generative reference renderer driven by structural videos and optional first-frame appearance.
+- **[NeuralSRender](https://arxiv.org/abs/2610.29200)** — Uses G-buffers and material/weather controls for sim-to-real driving-video rendering.
+- **[AnyGameRenderer](https://arxiv.org/abs/2610.31466)** — Renders entity-consistent game videos from coarse gameplay proxies and introduces an entity-level benchmark.
+- **[VideoCoCo](https://arxiv.org/abs/2607.27380)** — Agentic dual-engine pipeline using code as chain-of-thought for physically consistent video generation.
+- **[Diffusion as Shader](https://arxiv.org/abs/2501.03847)** — Uses 3D-aware video diffusion as a controllable shader over geometry, motion and camera signals.
+- **[DiffusionRenderer](https://arxiv.org/abs/2501.18590)** — Neural inverse and forward rendering with geometry, PBR materials, lighting and video diffusion.
+- **[Generative World Renderer](https://arxiv.org/abs/2604.02329)** — G-buffer-conditioned generative rendering for geometry and surface-material control.
+- **[Video-Coder](https://arxiv.org/abs/2611.09894)** — Reinforces an agent that iteratively codes Blender scenes and learns from rendered white-box drafts.
+- **[Generative Cinematographer](https://arxiv.org/abs/2610.02180)** — Composes camera and object motion from 3D handles and world-position maps.
+- **[Proxy2World](https://arxiv.org/abs/2609.35023)** — Generates worlds from lightweight proxy depth, camera paths and first-frame references.
+- **[WorldWeave](https://arxiv.org/abs/2609.34221)** — Grows persistent geometric worlds from metric terrain, placed assets, depth and masks.
+- **[ProxyUp](https://arxiv.org/abs/2607.03732)** — Training-free proxy-conditioned video generation for controllable foreground dynamics.
+- **[Eidetic Code World Model](https://arxiv.org/abs/2611.28878)** — Combines static code scenes, camera routes, 3D Gaussian appearance and recent-frame memory.
+- **[Matrix-Game 4.0](https://arxiv.org/abs/2610.27999)** — Real-time playable game worlds driven by rules, state, layout, motion and camera controls.
+- **[BoxWorld](https://arxiv.org/abs/2610.36371)** — Lets a world engine control object boxes, attributes and status while a video model renders frames.
+- **[GameWM](https://arxiv.org/abs/2611.19247)** — Interaction-centric game world model with layout, hit timing, depth, semantics and collision proxies.
+- **[ContextRenderer](https://arxiv.org/abs/2611.25838)** — Dynamic-context rendering for interactive game worlds with state, interaction and style shifts.
+- **[MemoRenderer](https://arxiv.org/abs/2611.37359)** — Code-driven world rendering with geometry-aligned memory and instance-aware retrieval.
+- **[A Mesh to Remember](https://arxiv.org/abs/2611.32445)** — Persistent appearance for interactive video worlds using mesh proxies and surface memory.
+- **[RealWonder](https://arxiv.org/abs/2603.05449)** — Real-time physical action-conditioned video generation from simulated forces and coarse visual signals.
+- **[Generative World Renderer at the Speed of Play](https://arxiv.org/abs/2607.18703)** — G-buffer-conditioned rendering designed for interactive game-speed generation.
+- **[State World Models](https://arxiv.org/abs/2610.26811)** — Executes hidden combat and quest rules before generating pixels from compiled state and preview signals.
+- **[AgentGarten](https://arxiv.org/abs/2610.12374)** — Uses scene programs and interactive state to create code worlds for evolving agents.
+- **[Mallea](https://arxiv.org/abs/2610.21283)** — Coding-agent workflow for building, steering and memorizing editable worlds.
+- **[GSExplorer](https://arxiv.org/abs/2611.01543)** — Interactive world generation with a persistent SLAM-updated 3D Gaussian world state.
+- **[PlayGen2](https://arxiv.org/abs/2611.07867)** — Real-time playable worlds with explicit occupancy and entity 3D state.
+- **[Magpie](https://arxiv.org/abs/2608.27168)** — Real-time world renderer for interactive games using white-box RGB, initial frames and prompts.
+- **[UniWorld](https://arxiv.org/abs/2610.32381)** — Unified real-time visual world simulation with rolling depth trajectories and edits.
+- **[Closing the Loop](https://arxiv.org/abs/2607.21848)** — Training-free revisit consistency for autoregressive generative rendering with engine depth and camera poses.
+
 ### Generative and executable UI
 
 - **[CopilotKit](https://github.com/CopilotKit/CopilotKit) ![Star](https://img.shields.io/github/stars/CopilotKit/CopilotKit.svg?style=social&label=Star)** — React framework for agentic and generative UI, including components that render model-produced UI states.
@@ -888,8 +925,35 @@ These tools turn source code, dependency data or a system description into navig
 
 - **[RoboUniverse-10K](https://arxiv.org/abs/2611.31002)** · [project](https://lab.einsia.ai/) · [evaluation code](https://github.com/Einsia/RoboUniverse-10K) ![Star](https://img.shields.io/github/stars/Einsia/RoboUniverse-10K.svg?style=social&label=Star) · [dataset](https://huggingface.co/datasets/Einsia/RoboUniverse-10K) · [model](https://huggingface.co/Einsia/RoboUniverse-35B-A3B) — Real-to-sim benchmark with 10,807 resettable physics environments for coding agents that control robots through executable programs; includes a 500-task held-out evaluation. The evaluation code is Apache-2.0.
 
+### Generative rendering and world-model benchmarks
+
+- **[PROWBench](https://arxiv.org/abs/2610.02205)** — Tests whether video models render what an upstream program specifies, separating specification adherence from visual quality.
+- **[WorldDraft](https://arxiv.org/abs/2611.16217)** — Evaluates whether code-built world drafts can be faithfully rendered by video models across a set of simulated worlds.
+- **[VibePrevisBench](https://arxiv.org/abs/2611.15789)** — Benchmarks coding agents that construct executable 4D Blender scenes from briefs, references and opening frames.
+- **[Code2Video-Compass](https://arxiv.org/abs/2610.28416)** — Comprehensive benchmark for code-based video generation across text-to-video, image-to-video and video-to-video settings.
+- **[4DCodeBench](https://arxiv.org/abs/2610.03715)** — Evaluates agents on inverse graphics and dynamic-scene reconstruction through executable code.
+- **[BVB](https://arxiv.org/abs/2609.15478)** — Benchmarks agentic video understanding through programmatic reconstruction in Blender.
+- **[BlenderWorld](https://arxiv.org/abs/2610.23986)** — Evaluates visual agents that create 3D Blender scenes from real-world references.
+- **[PhySimCode](https://arxiv.org/abs/2610.15722)** — Benchmark and evaluation method for physics video-to-code generation.
+- **[CodeActionBench](https://arxiv.org/abs/2609.33807)** — Evaluates agentic code-as-policy for embodied manipulation.
+- **[ProxyGenBench](https://arxiv.org/abs/2611.34457)** — Measures proxy-guided video rendering through structured inputs and stage-specific checklists.
+
 ## 📰 Articles, Surveys and Cross-lists
 
+- **[GenRender Hub](https://genrender-hub.github.io/)** · [survey repository](https://github.com/GenRender-Hub/Awesome-Generative-Renderers) ![Star](https://img.shields.io/github/stars/GenRender-Hub/Awesome-Generative-Renderers.svg?style=social&label=Star) — Living survey of video models as generative renderers, with 347 cited works, 72 systems and a machine-readable catalog.
+- **[Agentic Visual Generation](https://arxiv.org/abs/2609.06758)** — Frames visual generation as agentic control over planning, tools, rendering and iterative verification.
+- **[Video Generation Meets Agent Harness](https://arxiv.org/abs/2610.40191)** — Surveys agentic video generation, agentic world modeling and recursive self-improvement loops.
+- **[Agentic World Modeling](https://arxiv.org/abs/2604.22748)** — Organizes world modeling around foundations, capabilities, laws, tool use and agentic interaction.
+- **[World Action Models: A Survey](https://arxiv.org/abs/2606.20781)** — Surveys action-conditioned world models that connect visual simulation with executable decisions.
+- **[3D and 4D World Modeling: A Survey](https://arxiv.org/abs/2509.07996)** — Reviews explicit 3D/4D representations, dynamics, rendering and interactive world generation.
+- **[From Pixels to States](https://arxiv.org/abs/2607.14076)** — Reframes interactive world models as game engines with explicit state, rules and controllable transitions.
+- **[Code as Worlds](https://arxiv.org/abs/2608.27549)** — Studies agentic discovery of executable world representations for physical reasoning.
+- **[NEWTON](https://arxiv.org/abs/2605.18396)** — Agentic planning for physically grounded video generation with executable simulation and visual feedback.
+- **[VOL-Agent](https://arxiv.org/abs/2611.23950)** — Programs films through a video orchestration language and an agentic production system.
+- **[Coda-DaVinci](https://arxiv.org/abs/2611.26595)** — Reimagines video generation around code-to-video planning and rendering.
+- **[PhysOPSD](https://arxiv.org/abs/2611.12411)** — Uses code as privileged structure for physically plausible video generation.
+- **[MeshAxiom](https://arxiv.org/abs/2611.36484)** — Agent-native 3D foundation stack for programmable worlds and structured scene control.
+- **[ChronoAgentic](https://arxiv.org/abs/2605.14398)** — Code-based multi-agent world simulator for constructing physically grounded simulations.
 - **[A Survey of Image-to-Code Generation for Software Engineering](https://arxiv.org/abs/2611.18575)** — Broad survey covering UI/front-end code, diagram-to-code, visual repair and visual testing code.
 - **[Beyond NL2Code](https://arxiv.org/abs/2606.15932)** — Multimodal code-intelligence survey with sections on UI generation, scientific visualization and structured graphics.
 - **[Awesome Visual Coding](https://github.com/kissshhot/Awesome-Visual-Coding) ![Star](https://img.shields.io/github/stars/kissshhot/Awesome-Visual-Coding.svg?style=social&label=Star)** — Source-audited research catalog focused on visual inputs, UI reconstruction, visual editing and render feedback.
